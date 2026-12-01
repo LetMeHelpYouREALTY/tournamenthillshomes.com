@@ -3,7 +3,8 @@ import { siteConfig } from "@/lib/site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url.replace(/\/$/, "");
-  const lastModified = new Date();
+  // No lastmod: these pages have no stored content-change date, and a build-time
+  // date would tell Google every URL changed on each deploy.
 
   // Core pages
   const corePages = [
@@ -241,7 +242,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return allPages.map((page) => ({
     url: page.url,
-    lastModified,
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));
