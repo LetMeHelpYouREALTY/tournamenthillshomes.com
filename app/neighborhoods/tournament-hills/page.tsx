@@ -321,7 +321,7 @@ export default function TournamentHillsPage() {
               />
             </div>
             <p className="text-center text-sm text-slate-500 mt-3">
-              {officeInfo.address.full} · {agentInfo.phoneFormatted}
+              {officeInfo.name} · License S.0197614.LLC · {agentInfo.phoneFormatted}
             </p>
           </section>
 

@@ -12,7 +12,7 @@ Hyperlocal SEO microsite for **Tournament Hills** (Summerlin West, Las Vegas 891
 
 - **Dr. Jan Duffy** (never "Janet") — License S.0197614.LLC
 - Berkshire Hathaway HomeServices Nevada Properties
-- Office: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134
+- Office address: none on this site (another site keeps that office address). Footer shows Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC
 
 ## Canonical URL
 
