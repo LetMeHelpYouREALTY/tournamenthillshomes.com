@@ -33,6 +33,11 @@ const nextConfig = {
         destination: "https://www.tournamenthillshomes.com/:path*",
         permanent: true,
       },
+      {
+        source: "/google-business",
+        destination: "/contact",
+        permanent: true,
+      },
     ];
   },
 
