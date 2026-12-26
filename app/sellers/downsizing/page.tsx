@@ -83,12 +83,11 @@ export default function DownsizingPage() {
                   Your Current Home
                 </h3>
                 <p className="text-slate-300 mb-4">
-                  Large family home you've owned for 15+ years. 4-5 bedrooms,
-                  big yard, endless maintenance. Kids are gone, and it's more
-                  space than you need.
+                  A 4-5 bedroom home you've owned for years, with a big yard
+                  and steady upkeep. It's more space than you need now.
                 </p>
                 <div className="text-2xl font-bold text-blue-400">
-                  Value: $650K-$900K
+                  Value: ask for a free estimate
                 </div>
               </div>
               <div className="bg-white/10 rounded-xl p-6">
@@ -101,17 +100,16 @@ export default function DownsizingPage() {
                   no yard work, resort amenities. Travel when you want.
                 </p>
                 <div className="text-2xl font-bold text-green-400">
-                  Cost: $400K-$550K
+                  Sun City Summerlin: $400,000 median
                 </div>
                 <div className="text-sm text-green-300 mt-1">
-                  + $150K-$350K in your pocket
+                  November 2026 · Source: Rechat market data
                 </div>
               </div>
             </div>
             <p className="text-center text-slate-300 text-lg">
-              Many downsizers walk away with{" "}
-              <strong>$150,000-$350,000+ in equity</strong> while upgrading
-              their lifestyle.
+              The difference between your sale price and your next home is
+              equity you can keep. Dr. Jan will run the numbers for your home.
             </p>
           </section>
 
@@ -133,7 +131,7 @@ export default function DownsizingPage() {
                   lifestyle, built-in social network, exterior maintenance
                   included.
                 </p>
-                <div className="text-blue-600 font-semibold">$375K - $650K</div>
+                <div className="text-blue-600 font-semibold">Sun City Summerlin: $400,000 median, Nov 2026</div>
                 <Link
                   href="/55-plus-communities"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -154,7 +152,7 @@ export default function DownsizingPage() {
                   stairs, smaller yard, lower utility costs. Age-in-place
                   features available.
                 </p>
-                <div className="text-blue-600 font-semibold">$400K - $600K</div>
+                <div className="text-blue-600 font-semibold">Ask for recent sales</div>
                 <Link
                   href="/contact"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -171,11 +169,11 @@ export default function DownsizingPage() {
                   Lock-and-Leave Condos
                 </h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Secure, zero-maintenance living. Travel for months without
+                  Low-maintenance living. Travel for months without
                   worry. Guard-gated options available in Summerlin and
                   Henderson.
                 </p>
-                <div className="text-blue-600 font-semibold">$275K - $500K</div>
+                <div className="text-blue-600 font-semibold">Valley condo median: $263,500, Nov 2026</div>
                 <Link
                   href="/contact"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -301,10 +299,10 @@ export default function DownsizingPage() {
                       Community
                     </th>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
-                      Price Range
+                      Recent Sales
                     </th>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
-                      HOA/Mo
+                      HOA Dues
                     </th>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
                       Top Amenity
@@ -315,32 +313,32 @@ export default function DownsizingPage() {
                   {[
                     {
                       name: "Sun City Summerlin",
-                      price: "$375K-$650K",
-                      hoa: "$165-$220",
+                      price: "$400,000 median, Nov 2026",
+                      hoa: "Ask for current dues",
                       amenity: "4 golf courses",
                     },
                     {
                       name: "Sun City Anthem",
-                      price: "$400K-$700K",
-                      hoa: "$150-$200",
+                      price: "$635,721 average, 12 months",
+                      hoa: "Ask for current dues",
                       amenity: "Mountain views",
                     },
                     {
                       name: "Heritage at Stonebridge",
-                      price: "$450K-$600K",
-                      hoa: "$175-$225",
+                      price: "Ask for recent sales",
+                      hoa: "Ask for current dues",
                       amenity: "Resort pool",
                     },
                     {
                       name: "Del Webb Lake Las Vegas",
-                      price: "$400K-$650K",
-                      hoa: "$180-$250",
+                      price: "Ask for recent sales",
+                      hoa: "Ask for current dues",
                       amenity: "Lake access",
                     },
                     {
                       name: "Solera at Anthem",
-                      price: "$375K-$550K",
-                      hoa: "$140-$180",
+                      price: "Ask for recent sales",
+                      hoa: "Ask for current dues",
                       amenity: "Smaller, intimate",
                     },
                   ].map((community, index) => (
@@ -373,6 +371,12 @@ export default function DownsizingPage() {
                 View Detailed 55+ Community Guide →
               </Link>
             </p>
+            <p className="text-center text-sm text-slate-500 mt-2">
+              Source: Rechat market data, all residential properties. Sun City
+              Summerlin: November 2026. Sun City Anthem: December 2025 –
+              November 2026. Valley condo median: Las Vegas REALTORS®, November
+              2026.
+            </p>
           </section>
 
           {/* What to Consider */}
@@ -389,8 +393,8 @@ export default function DownsizingPage() {
                   <li className="flex items-start">
                     <DollarSign className="h-5 w-5 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <div>
-                      <strong>HOA Fees:</strong> 55+ communities range from
-                      $140-$250/month. Ensure you understand what's included
+                      <strong>HOA Fees:</strong> Dues differ by community and
+                      change each year. Ask for the current amount and what's included
                       (landscaping, exterior maintenance, amenities).
                     </div>
                   </li>
@@ -398,8 +402,8 @@ export default function DownsizingPage() {
                     <DollarSign className="h-5 w-5 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <div>
                       <strong>Capital Gains:</strong> If you've lived in your
-                      home 2+ years, up to $500,000 (married) in gains are
-                      tax-free. Consult a CPA for larger gains.
+                      home 2 of the last 5 years, up to $500,000 (married filing
+                      jointly) in gains may be tax-free under IRS rules. Consult a CPA for larger gains.
                     </div>
                   </li>
                   <li className="flex items-start">
@@ -420,8 +424,8 @@ export default function DownsizingPage() {
                   <li className="flex items-start">
                     <Users className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
                     <div>
-                      <strong>Guest Space:</strong> Kids and grandkids still
-                      visit. Consider a home with a guest room or nearby
+                      <strong>Guest Space:</strong> If you host overnight
+                      guests, Consider a home with a guest room or nearby
                       vacation rentals for overflow.
                     </div>
                   </li>
@@ -530,7 +534,7 @@ export default function DownsizingPage() {
               {[
                 {
                   q: "How much can I expect to pocket when downsizing?",
-                  a: "Most downsizers moving from large family homes ($650K-$900K) to 55+ communities or condos ($400K-$550K) walk away with $150,000-$350,000+ in net equity after all costs. Dr. Jan provides a detailed projection based on your specific situation.",
+                  a: "It depends on your sale price, your payoff and the home you buy next. For reference, Sun City Summerlin's median sale price was $400,000 in November 2026 (Rechat market data). Dr. Jan provides a detailed projection based on your specific situation.",
                 },
                 {
                   q: "What if my home needs repairs before selling?",
@@ -538,7 +542,7 @@ export default function DownsizingPage() {
                 },
                 {
                   q: "How do I choose between 55+ communities?",
-                  a: "Key factors include HOA fees and what they cover, community size and culture, amenities that match your interests, location relative to family/healthcare, and financial stability of the HOA. Dr. Jan tours communities with you and provides unbiased comparisons.",
+                  a: "Key factors include HOA fees and what they cover, community size and culture, amenities that match your interests, location relative to the people and places you visit most, and financial stability of the HOA. Dr. Jan tours communities with you and provides unbiased comparisons.",
                 },
                 {
                   q: "Can I buy before selling my current home?",
@@ -607,7 +611,7 @@ export default function DownsizingPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

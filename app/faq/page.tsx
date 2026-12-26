@@ -121,11 +121,11 @@ const faqCategories = [
     faqs: [
       {
         q: "Is Las Vegas good for real estate investing?",
-        a: "Yes. Las Vegas offers strong rental yields, appreciation potential, no state income tax, and a growing population. However, not all areas perform equally—Dr. Jan can identify neighborhoods with the best investment potential.",
+        a: "It can be, depending on the property and your goals. Nevada has no state income tax, but rents, HOA rental rules and short-term rental rules differ by area. Dr. Jan can pull recent sales and rental listings for the areas you are considering.",
       },
       {
         q: "What kind of returns can I expect?",
-        a: "Returns vary by property type and location. Typical Las Vegas rental properties generate 5-8% cash-on-cash returns. Dr. Jan can analyze specific opportunities and provide realistic projections.",
+        a: "Returns vary by property, price, rent, HOA dues, taxes and financing, so there is no typical figure we can promise. Dr. Jan can run the numbers for a specific property with you.",
       },
       {
         q: "Does BHHS help with rental properties?",
@@ -141,8 +141,8 @@ const faqCategories = [
         a: "Absolutely! Our global network of 50,000+ agents makes relocations seamless. Dr. Jan can coordinate with BHHS agents in your current city while providing expert guidance on Las Vegas neighborhoods, schools, and communities.",
       },
       {
-        q: "What are the best neighborhoods for families?",
-        a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities.",
+        q: "How do I choose a Las Vegas neighborhood?",
+        a: "Start with the features you need: square footage, bedrooms, lot size, parks and trails nearby, commute times and HOA dues. Summerlin, Henderson (Green Valley, Inspirada) and Centennial Hills differ on all of these. Check school zoning for any address with CCSD. Dr. Jan can match neighborhoods to your list and budget.",
       },
       {
         q: "How is the cost of living in Las Vegas?",
@@ -184,7 +184,7 @@ const pageSchemas = combineSchemas(
     description:
       "Comprehensive FAQ about Las Vegas real estate, buying, selling, investing, and working with Dr. Jan Duffy at Berkshire Hathaway HomeServices Nevada Properties.",
     url: "/faq",
-    dateModified: "2026-01-25",
+    dateModified: "2026-12-26",
   }),
   generateFAQSchema(allFaqs),
 );

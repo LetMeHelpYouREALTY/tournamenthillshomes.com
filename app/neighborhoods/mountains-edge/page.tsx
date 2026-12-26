@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/neighborhoods/mountains-edge' },
   title: "Berkshire Hathaway HomeServices Mountains Edge | Southwest Las Vegas",
   description:
-    "Find Mountains Edge homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in this southwest Las Vegas community. Median price $475K. Call (702) 500-1955.",
+    "Find Mountains Edge homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy covers this southwest Las Vegas master plan. November 2026 median sale price $482,450 (Rechat). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Mountains Edge",
     "Mountains Edge homes for sale",
@@ -33,7 +33,7 @@ const faqSchema = {
       name: "What is the current median home price in Mountains Edge?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Mountains Edge's median home price is $475,000, up 4.5% year-over-year. Prices range from $380,000 for smaller homes to over $750,000 for larger properties with mountain and Strip views.",
+        text: "In November 2026 the median sale price in Mountain's Edge was $482,450, up 7.4% from a year earlier, with 14 homes sold and 139 listed for sale (Rechat market data, area \"Mountain's Edge\").",
       },
     },
     {
@@ -41,7 +41,7 @@ const faqSchema = {
       name: "What makes Mountains Edge different from other Las Vegas communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mountains Edge offers the largest park in the Las Vegas Valley—the 120-acre Exploration Peak Park with stunning views—plus master-planned amenities at prices below Summerlin or Henderson. It's ideal for buyers seeking value without sacrificing lifestyle.",
+        text: "Exploration Peak Park, a Clark County park of nearly 80 acres (24 developed), has trails up the 2,846-foot Exploration Peak, an Old West play area, a water play area, an amphitheater and picnic areas. The master association also maintains Paiute Park and Nathaniel Jones Park, which has the community's dog park.",
       },
     },
     {
@@ -106,63 +106,60 @@ export default function MountainsEdgePage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Mountains Edge Market | January 2026
+              Mountain&apos;s Edge Market | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $475,000
+                  $482,450
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  27 Days
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  38 Days
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">234</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  139
+                </div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +4.5%
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  +7.4%
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Change in a Year</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Source: Rechat market data, area “Mountain’s Edge”, all residential, November 2026.
+            </p>
           </section>
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Mountains Edge: Southwest Las Vegas's Best Value for
-                Master-Planned Living
+                Mountains Edge: Southwest Las Vegas Master Plan Below the
+                Mountains
               </h2>
               <p>
-                <strong>Mountains Edge</strong> delivers what many Las Vegas
-                buyers are seeking: master-planned community amenities at prices
-                significantly below Summerlin or Henderson. This 3,500-acre
-                community in southwest Las Vegas offers mountain views,
-                exceptional parks, and modern homes—without the premium prices
-                of the valley's more established luxury markets.{" "}
-                <strong>Berkshire Hathaway HomeServices</strong>
-                helps value-conscious buyers discover Mountains Edge's
-                potential.
+                <strong>Mountains Edge</strong> is a master-planned community
+                in southwest Las Vegas with mountain views and parks run by its
+                master association. In November 2026 its median sale price was
+                $482,450, close to the Las Vegas Valley single-family median of
+                $476,000 (Rechat market data; Las Vegas REALTORS®).{" "}
+                <strong>Berkshire Hathaway HomeServices</strong> helps buyers
+                compare it with nearby areas.
               </p>
               <p>
-                The community's crown jewel is Exploration Peak Park—120 acres
-                of open space that stands as the Las Vegas Valley's largest
-                park. From the park's summit, residents enjoy panoramic views of
-                the Las Vegas Strip, surrounding mountains, and the desert floor
-                stretching to the horizon. It's a daily reminder that Mountains
-                Edge offers something special: the combination of suburban
-                convenience with genuine connection to Southern Nevada's natural
-                beauty.
+                Its best-known park is Exploration Peak Park. Clark County
+                lists it at nearly 80 acres, 24 of them developed, with walking
+                and bike trails to the top of the 2,846-foot peak and views
+                across the valley.
               </p>
               <p>
                 <strong>
@@ -170,10 +167,9 @@ export default function MountainsEdgePage() {
                 </strong>{" "}
                 serves Mountains Edge buyers with the same commitment to
                 excellence we bring to the valley's luxury markets. Dr. Jan
-                Duffy understands that value doesn't mean compromise—it means
-                finding the right home at the right price. For families priced
-                out of Summerlin or Henderson, Mountains Edge delivers
-                comparable lifestyle at accessible prices.
+                Duffy understands that value doesn&apos;t mean compromise—it
+                means finding the right home at the right price, with the
+                square footage, lot and commute you need.
               </p>
 
               {/* Community Highlights */}
@@ -189,12 +185,10 @@ export default function MountainsEdgePage() {
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                    The valley's largest park spans 120 acres with hiking
-                    trails, picnic areas, playgrounds, and an iconic summit
-                    offering 360-degree views of Las Vegas. On clear days, you
-                    can see the Strip's towers glittering against the mountain
-                    backdrop—a view that never gets old. This park alone makes
-                    Mountains Edge unique.
+                    Clark County lists Exploration Peak Park at nearly 80 acres,
+                    with trails up the peak, an Old West play area with a
+                    covered wagon, a water play area with spray jets, an
+                    outdoor amphitheater and first-come picnic areas.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -205,24 +199,24 @@ export default function MountainsEdgePage() {
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                    Mountains Edge's median price of $475,000 is roughly
-                    $150,000 less than Summerlin and $50,000 less than Henderson
-                    for comparable homes. Buyers get modern construction,
-                    master-planned amenities, and mountain views at prices that
-                    allow for better financial flexibility. It's affordable
-                    luxury done right.
+                    The November 2026 median sale price was $482,450 (Rechat
+                    market data), against $472,500 for the Rechat
+                    &ldquo;Summerlin&rdquo; area and $472,375 for Henderson.
+                    Compare homes by size, lot and HOA dues, not by area
+                    medians alone.
                   </p>
                 </div>
               </div>
 
               {/* Schools */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
-                Mountains Edge School Districts
+                Schools Near Mountains Edge
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Mountains Edge is served by Clark County School District with
-                  several newer schools built for the growing community:
+                  Mountains Edge is in the Clark County School District.
+                  Schools in and near the area include the ones below; zones
+                  change, so check any address with CCSD&apos;s zoning search.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -387,9 +381,9 @@ export default function MountainsEdgePage() {
                 <div className="grid md:grid-cols-2 gap-4">
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>
-                      <strong>Exploration Peak Park:</strong> 120 acres—valley's
-                      largest park. Hiking trails to summit with 360° views of
-                      Strip and mountains.
+                      <strong>Exploration Peak Park:</strong> nearly 80 acres
+                      (Clark County). Trails to the 2,846-foot summit with
+                      views of the valley.
                     </li>
                     <li>
                       <strong>Mountains Edge Regional Park:</strong> Sports
@@ -418,21 +412,17 @@ export default function MountainsEdgePage() {
               </div>
 
               <p className="mt-8">
-                The current market shows <strong>234 active listings</strong>{" "}
-                with homes averaging
-                <strong> 27 days on market</strong>. The median price of{" "}
-                <strong>$475,000</strong>
-                represents steady 4.5% year-over-year appreciation—sustainable
-                growth that suggests continuing value. Properties range from
-                $380,000 for entry-level homes to over $750,000 for larger
-                properties with premium views and upgraded features.
+                In November 2026, Mountain&apos;s Edge had{" "}
+                <strong>139 homes for sale</strong> and 14 sales at a median
+                of <strong>$482,450</strong>, up 7.4% from a year earlier,
+                with a median of <strong>38 days on market</strong> (Rechat
+                market data).
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in
                 Mountains Edge means getting honest guidance about where the
                 community offers the best value. Dr. Jan Duffy helps buyers
-                identify neighborhoods with the strongest appreciation
-                potential, homes with the best views, and properties that
+                compare neighborhoods by recent sales, homes with the best views, and properties that
                 represent genuine value rather than superficial appeal. That
                 expertise—combined with the BHHS commitment to client
                 service—ensures Mountains Edge buyers make informed decisions.
@@ -469,10 +459,10 @@ export default function MountainsEdgePage() {
                   What is the current median home price in Mountains Edge?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Mountains Edge's median home price is
-                  $475,000, up 4.5% year-over-year. Prices range from $380,000
-                  for smaller homes to over $750,000 for larger properties with
-                  mountain and Strip views.
+                  In November 2026 the median sale price in Mountain&apos;s Edge
+                  was $482,450, up 7.4% from a year earlier, with 14 homes sold
+                  and 139 listed for sale (Rechat market data, area
+                  &ldquo;Mountain&apos;s Edge&rdquo;).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -481,11 +471,11 @@ export default function MountainsEdgePage() {
                   communities?
                 </h3>
                 <p className="text-slate-600">
-                  Mountains Edge offers the largest park in the Las Vegas
-                  Valley—the 120-acre Exploration Peak Park with stunning
-                  views—plus master-planned amenities at prices below Summerlin
-                  or Henderson. It's ideal for buyers seeking value without
-                  sacrificing lifestyle.
+                  Exploration Peak Park, a Clark County park of nearly 80 acres
+                  (24 developed), has trails up the 2,846-foot peak, an Old
+                  West play area, water play, an amphitheater and picnic areas.
+                  The master association also maintains Paiute Park and
+                  Nathaniel Jones Park, which has the community&apos;s dog park.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -536,7 +526,7 @@ export default function MountainsEdgePage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

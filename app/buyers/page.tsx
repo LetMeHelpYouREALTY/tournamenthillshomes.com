@@ -84,32 +84,32 @@ const buyingSteps = [
 const neighborhoods = [
   {
     name: "Summerlin",
-    price: "$625K",
+    price: "$472,500",
     description: "Master-planned community with Red Rock views",
   },
   {
     name: "Henderson",
-    price: "$485K",
+    price: "$472,375",
     description: "Master-planned communities and parks",
   },
   {
     name: "Green Valley",
-    price: "$520K",
-    description: "Established with mature landscaping",
+    price: "$415,000",
+    description: "Mature landscaping, larger lots",
   },
   {
     name: "The Ridges",
-    price: "$2.5M",
+    price: "$3.34M avg.",
     description: "Ultra-luxury guard-gated estates",
   },
   {
     name: "North Las Vegas",
-    price: "$385K",
-    description: "Affordable new construction",
+    price: "$408,000",
+    description: "Newer homes below the valley median",
   },
   {
     name: "Southern Highlands",
-    price: "$750K",
+    price: "$1.07M avg.",
     description: "Golf course community",
   },
 ];
@@ -254,9 +254,11 @@ export default function BuyersPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Las Vegas offers diverse neighborhoods for every lifestyle and
               budget. Whether you're seeking luxury estates in guard-gated
-              communities, family homes near nearby public schools, or affordable
-              new construction, Dr. Jan helps you find the perfect neighborhood.
-              Here's a quick guide to median prices and what each area offers.
+              communities, a four-bedroom home near a park, or new
+              construction, Dr. Jan helps you find the right neighborhood.
+              Prices below are Rechat market data: November 2026 medians, or
+              12-month averages (December 2025 – November 2026) for The Ridges
+              and Southern Highlands.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {neighborhoods.map((neighborhood) => (
@@ -311,9 +313,10 @@ export default function BuyersPage() {
                   California Relocators
                 </h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  0% state income tax, 40-60% lower home prices. See what your
-                  CA equity buys in Las Vegas. Dr. Jan specializes in helping
-                  California families transition to Nevada.
+                  No state personal income tax, and a valley single-family
+                  median of $476,000 in November 2026 (Las Vegas REALTORS®).
+                  Dr. Jan specializes in helping California buyers move to
+                  Nevada.
                 </p>
                 <span className="text-blue-600 font-semibold text-sm">
                   Learn More →
@@ -437,30 +440,31 @@ export default function BuyersPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Buyer Market Statistics | January 2026
+              Las Vegas Buyer Market Statistics | November 2026
             </h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
               Understanding the current market helps you make informed decisions
-              about timing, pricing, and negotiation strategies. Here's a
-              snapshot of what buyers are facing in the Las Vegas market right
-              now.
+              about timing, pricing, and negotiation strategies. Las Vegas
+              Valley, November 2026 · Source: Las Vegas REALTORS®.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">$450K</div>
-                <div className="text-blue-200 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold mb-1">$476,000</div>
+                <div className="text-blue-200 text-sm">Single-Family Median</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">4,850</div>
-                <div className="text-blue-200 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold mb-1">7,753</div>
+                <div className="text-blue-200 text-sm">
+                  Homes for Sale Without Offers
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">28 Days</div>
-                <div className="text-blue-200 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold mb-1">~7 Months</div>
+                <div className="text-blue-200 text-sm">Supply of Homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">+4.2%</div>
-                <div className="text-blue-200 text-sm">Year-Over-Year</div>
+                <div className="text-3xl font-bold mb-1">-2.7%</div>
+                <div className="text-blue-200 text-sm">Median Change in a Year</div>
               </div>
             </div>
           </section>
@@ -495,11 +499,11 @@ export default function BuyersPage() {
                 },
                 {
                   q: "How competitive is the Las Vegas housing market?",
-                  a: "The Las Vegas market is moderately competitive with 2.1 months of inventory—a slight seller's market. Well-priced homes in desirable areas like Summerlin and Henderson often receive multiple offers within the first week. Having a pre-approval and experienced agent gives you a significant advantage.",
+                  a: "Less than a year ago. In November 2026 the Las Vegas Valley had nearly 7 months of supply, up from 5 a year earlier, and 7,753 single-family homes for sale without offers (Las Vegas REALTORS®). Well-priced homes still sell: 69.2% of single-family homes sold that month sold within 60 days. A pre-approval and an experienced agent still help.",
                 },
                 {
-                  q: "What are the best neighborhoods for families in Las Vegas?",
-                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
+                  q: "How do I choose a Las Vegas neighborhood?",
+                  a: "Start with the features you need: square footage, bedrooms, lot size, parks and trails nearby, commute times and HOA dues. Summerlin, Henderson (Green Valley, Inspirada) and Centennial Hills differ on all of these. Check school zoning for any address with CCSD. Dr. Jan can match neighborhoods to your list, budget and commute.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -544,7 +548,7 @@ export default function BuyersPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

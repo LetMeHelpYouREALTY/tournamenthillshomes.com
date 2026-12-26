@@ -47,7 +47,7 @@ export interface CommunityAmenity {
 export interface SeniorCommunityData {
   name: string;
   description: string;
-  priceRange: string;
+  priceRange?: string;
   numberOfHomes: number;
   yearBuilt?: string;
   amenities: CommunityAmenity[];
@@ -98,7 +98,7 @@ export function generateRealEstateAgentSchema() {
     description: siteConfig.description,
     telephone: "+1-702-500-1955",
     email: agentInfo.email,
-    priceRange: "$385K - $10M+",
+    priceRange: "$$$",
     address: {
       "@type": "PostalAddress",
       addressLocality: officeInfo.address.city,

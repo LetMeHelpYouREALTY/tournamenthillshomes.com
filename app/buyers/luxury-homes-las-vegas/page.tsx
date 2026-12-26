@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/buyers/luxury-homes-las-vegas' },
   title: "Luxury Homes Las Vegas | Berkshire Hathaway HomeServices",
   description:
-    "Las Vegas luxury real estate from $1.2M to $10M+. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation. Call (702) 500-1955.",
+    "Las Vegas luxury real estate: guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation. Call (702) 500-1955.",
   keywords: [
     "luxury homes Las Vegas",
     "The Ridges Las Vegas",
@@ -40,7 +40,7 @@ const faqSchema = {
       name: "What is the luxury home market like in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Las Vegas luxury ($1M+) has appreciated 161% since 2015, making it #4 nationally for luxury growth. The December 2025 luxury median is $1.45M. Cash buyers represent approximately 60% of luxury transactions.",
+        text: "Luxury sales are few and vary widely. From December 2025 through November 2026, The Ridges had 56 sales averaging about $3.34 million and Tournament Hills had 4 averaging about $4.01 million (Rechat market data). Across the whole valley, 26.7% of November 2026 sales were paid in cash (Las Vegas REALTORS®).",
       },
     },
     {
@@ -48,7 +48,7 @@ const faqSchema = {
       name: "What are the most exclusive luxury communities in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Ridges in Summerlin ($1.5M-$10M+) is the valley's most prestigious address. MacDonald Highlands and Ascaya in Henderson ($2M-$15M) offer Strip views. For high-rise luxury, Waldorf Astoria, Veer Towers, and Panorama Towers dominate the Strip corridor.",
+        text: "The Ridges and Tournament Hills in Summerlin are guard-gated custom-home communities. MacDonald Highlands and Ascaya in Henderson offer Strip views. For high-rise luxury, Waldorf Astoria, Veer Towers, and Panorama Towers dominate the Strip corridor.",
       },
     },
     {
@@ -91,7 +91,7 @@ export default function LuxuryHomesPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-slate-900 text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Star className="h-4 w-4 mr-2" />
-              $1.2M - $10M+
+              Guard-Gated · High-Rise · Custom
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Las Vegas Luxury Real Estate
@@ -111,42 +111,27 @@ export default function LuxuryHomesPage() {
           {/* Market Performance */}
           <section className="mb-16 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold mb-8 text-center">
-              Las Vegas Luxury Market Performance
+              Las Vegas Luxury Sales, December 2025 – November 2026
             </h2>
             <div className="grid md:grid-cols-4 gap-6 mb-8">
-              <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">
-                  +161%
+              {[
+                { value: "$3.34M", label: "The Ridges average sale (56 sales)" },
+                { value: "$4.01M", label: "Tournament Hills average sale (4 sales)" },
+                { value: "$1.07M", label: "Southern Highlands average sale (264 sales)" },
+                { value: "26.7%", label: "Valley sales paid in cash, Nov 2026" },
+              ].map(({ value, label }) => (
+                <div key={label} className="text-center">
+                  <div className="text-4xl font-bold text-amber-400 mb-2">
+                    {value}
+                  </div>
+                  <div className="text-slate-300 text-sm">{label}</div>
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Appreciation Since 2015
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">#4</div>
-                <div className="text-slate-300 text-sm">
-                  National Luxury Growth
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">
-                  $1.45M
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Luxury Median (Dec 2025)
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">
-                  60%
-                </div>
-                <div className="text-slate-300 text-sm">Cash Transactions</div>
-              </div>
+              ))}
             </div>
             <p className="text-center text-slate-300">
-              Las Vegas luxury real estate continues to outperform national
-              averages, driven by California migration, favorable tax
-              environment, and world-class amenities.
+              Averages are total sales ÷ homes sold. Sources: Rechat market
+              data for each area as named; cash share from Las Vegas REALTORS®,
+              November 2026.
             </p>
           </section>
 
@@ -167,7 +152,7 @@ export default function LuxuryHomesPage() {
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
                     <span className="text-2xl font-bold text-slate-900">
-                      $1.5M - $10M+
+                      $3.34M avg. (12 mo.)
                     </span>
                     <span className="bg-amber-100 text-amber-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Guard-Gated
@@ -218,7 +203,7 @@ export default function LuxuryHomesPage() {
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
                     <span className="text-2xl font-bold text-slate-900">
-                      $2M - $15M+
+                      Ask for recent sales
                     </span>
                     <span className="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Strip Views
@@ -244,7 +229,7 @@ export default function LuxuryHomesPage() {
                     </li>
                     <li className="flex items-center text-sm text-slate-700">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Henderson safety & schools
+                      City parks and Henderson libraries
                     </li>
                   </ul>
                   <Link
@@ -267,7 +252,7 @@ export default function LuxuryHomesPage() {
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
                     <span className="text-2xl font-bold text-slate-900">
-                      $1M - $15M+
+                      Ask for recent sales
                     </span>
                     <span className="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Full Service
@@ -316,7 +301,7 @@ export default function LuxuryHomesPage() {
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
                     <span className="text-2xl font-bold text-slate-900">
-                      $750K - $3M+
+                      $1.07M avg. (12 mo.)
                     </span>
                     <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Golf Community
@@ -468,7 +453,7 @@ export default function LuxuryHomesPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

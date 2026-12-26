@@ -365,7 +365,7 @@ export default function RelocationPage() {
                 {
                   city: "Phoenix, AZ",
                   insight:
-                    "Closer to family, lower cost than California. Strong job market in healthcare and tech.",
+                    "Desert Southwest living, lower cost than California. Strong job market in healthcare and tech.",
                   time: "4-5 hour drive",
                 },
                 {
@@ -514,7 +514,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "What if I have a corporate buyout offer?",
-                  a: "Corporate buyouts typically offer 90-95% of appraised value. Sometimes you can do better selling on the open market. Dr. Jan provides a market analysis so you can compare the buyout to likely market sale proceeds (minus costs).",
+                  a: "Buyout terms vary by company. Sometimes you can do better selling on the open market. Dr. Jan provides a market analysis so you can compare the buyout to likely market sale proceeds (minus costs).",
                 },
                 {
                   q: "How do I handle showings if I've already left?",
@@ -554,7 +554,7 @@ export default function RelocationPage() {
                   </li>
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                    School district guidance and commute analysis
+                    School zoning lookup (CCSD) and commute analysis
                   </li>
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
@@ -633,7 +633,7 @@ export default function RelocationPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

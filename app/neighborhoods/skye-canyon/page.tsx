@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/neighborhoods/skye-canyon' },
   title: "Berkshire Hathaway HomeServices Skye Canyon | Northwest Las Vegas",
   description:
-    "Find Skye Canyon homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in this premier northwest community. Median price $550K. Call (702) 500-1955.",
+    "Find Skye Canyon homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy covers this northwest Las Vegas master plan. November 2026 median sale price $549,000 (Rechat). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Skye Canyon",
     "Skye Canyon homes for sale",
@@ -33,7 +33,7 @@ const faqSchema = {
       name: "What is the current median home price in Skye Canyon?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Skye Canyon's median home price is $550,000, up 5.5% year-over-year. New construction ranges from $450,000 to $800,000, while resales offer additional options across all price points.",
+        text: "In November 2026 the median sale price in Skye Canyon was $549,000, up 4.9% from a year earlier, with 15 homes sold and 136 listed for sale (Rechat market data, area \"Skye Canyon\"). Ask builders for current new-home prices.",
       },
     },
     {
@@ -46,7 +46,7 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Is Skye Canyon good for families?",
+      name: "What parks and recreation are in Skye Canyon?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "Skye Canyon has parks with splash pads and play areas, community events, and the Skye Center community facility.",
@@ -97,7 +97,7 @@ export default function SkyeCanyonPage() {
               Berkshire Hathaway HomeServices Skye Canyon
             </h1>
             <p className="text-xl text-slate-600">
-              Northwest Las Vegas's fastest-growing community. Discover Skye
+              A master-planned community in northwest Las Vegas. Discover Skye
               Canyon with <strong>Berkshire Hathaway HomeServices</strong> and
               Dr. Jan Duffy.
             </p>
@@ -106,34 +106,37 @@ export default function SkyeCanyonPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Skye Canyon Real Estate Market | January 2026
+              Skye Canyon Real Estate Market | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $550,000
+                  $549,000
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  21 Days
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  41 Days
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">124</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  136
+                </div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.5%
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  +4.9%
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Change in a Year</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Source: Rechat market data, area “Skye Canyon”, all residential, November 2026.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -154,7 +157,7 @@ export default function SkyeCanyonPage() {
               <p>
                 What sets Skye Canyon apart is Skye Center—a stunning 15-acre
                 amenity complex that rivals resort facilities. The facility
-                features multiple pools including a zero-entry family pool and
+                features multiple pools including a zero-entry pool and
                 lap pool, a state-of-the-art fitness center, tennis and
                 pickleball courts, and flexible event spaces that host community
                 gatherings throughout the year. From summer movie nights to
@@ -219,8 +222,9 @@ export default function SkyeCanyonPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Skye Canyon features newer schools purpose-built for the
-                  community, plus access to established northwest schools:
+                  Skye Canyon is in the Clark County School District. Schools in
+                  and near the area include the ones below; zones change, so
+                  check any address with CCSD&apos;s zoning search.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -327,16 +331,14 @@ export default function SkyeCanyonPage() {
                   </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>
-                      <strong>Toll Brothers:</strong> Luxury homes from
-                      $600K-$800K. Known for quality and customization.
+                      <strong>Toll Brothers:</strong> Single-family homes.
+                      Known for customization.
                     </li>
                     <li>
-                      <strong>Woodside Homes:</strong> Mid-range to premium,
-                      $500K-$700K. Strong value.
+                      <strong>Woodside Homes:</strong> Single-family homes.
                     </li>
                     <li>
-                      <strong>Shea Homes:</strong> Energy-efficient designs,
-                      $550K-$750K.
+                      <strong>Shea Homes:</strong> Energy-efficient designs.
                     </li>
                   </ul>
                 </div>
@@ -346,16 +348,15 @@ export default function SkyeCanyonPage() {
                   </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>
-                      <strong>Lennar:</strong> Entry to mid-range, $450K-$600K.
+                      <strong>Lennar:</strong> Single-family homes.
                       "Everything's Included" packages.
                     </li>
                     <li>
-                      <strong>KB Home:</strong> Energy Star certified,
-                      $420K-$550K. Customization options.
+                      <strong>KB Home:</strong> Energy Star certified.
+                      Customization options.
                     </li>
                     <li>
-                      <strong>Century Communities:</strong> Affordable entry
-                      points, $400K-$520K.
+                      <strong>Century Communities:</strong> Single-family homes.
                     </li>
                   </ul>
                 </div>
@@ -372,7 +373,7 @@ export default function SkyeCanyonPage() {
                   </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>• Resort-style pool with cabanas</li>
-                    <li>• Zero-entry family pool and splash pad</li>
+                    <li>• Zero-entry pool and splash pad</li>
                     <li>• Lap pool for fitness swimming</li>
                     <li>• State-of-the-art fitness center</li>
                     <li>• Tennis and pickleball courts</li>
@@ -395,21 +396,19 @@ export default function SkyeCanyonPage() {
               </div>
 
               <p className="mt-8">
-                The current Skye Canyon market shows{" "}
-                <strong>124 active listings</strong> with homes averaging just{" "}
-                <strong>21 days on market</strong>—among the fastest in the
-                valley. The median price of <strong>$550,000</strong> reflects
-                5.5% year-over-year appreciation, driven by continued demand
-                from families seeking modern homes with exceptional amenities.
-                New construction from builders like Toll Brothers, Lennar, and
-                Woodside Homes ranges from $450,000 to $800,000.
+                In November 2026, Skye Canyon had{" "}
+                <strong>136 homes for sale</strong> and 15 sales at a median
+                of <strong>$549,000</strong>, up 4.9% from a year earlier,
+                with a median of <strong>41 days on market</strong> (Rechat
+                market data). Builders set their own prices and offers, so ask
+                each one for current prices in writing.
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for
                 your Skye Canyon purchase means working with agents who know
                 which builders offer the best quality, which lots have the best
                 views, and which upgrades deliver the best value. Dr. Jan Duffy
-                has helped dozens of families find their Skye Canyon homes, and
+                has helped many buyers find their Skye Canyon homes, and
                 that experience translates into better outcomes for buyers
                 navigating this competitive market.
               </p>
@@ -446,10 +445,10 @@ export default function SkyeCanyonPage() {
                   What is the current median home price in Skye Canyon?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Skye Canyon's median home price is
-                  $550,000, up 5.5% year-over-year. New construction ranges from
-                  $450,000 to $800,000, while resales offer additional options
-                  across all price points.
+                  In November 2026 the median sale price in Skye Canyon was
+                  $549,000, up 4.9% from a year earlier, with 15 homes sold and
+                  136 listed for sale (Rechat market data, area &ldquo;Skye
+                  Canyon&rdquo;). Ask builders for current new-home prices.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -465,13 +464,12 @@ export default function SkyeCanyonPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Is Skye Canyon good for families?
+                  What parks and recreation are in Skye Canyon?
                 </h3>
                 <p className="text-slate-600">
-                  Yes, Skye Canyon is designed for families with new schools,
-                  extensive children's amenities, community events, and safe
-                  neighborhoods. The community hosts events
-                  throughout the year at Skye Center.
+                  Skye Canyon has parks with splash pads and play areas,
+                  community events, and the Skye Center community facility
+                  with pools, a fitness center and sports courts.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -513,7 +511,7 @@ export default function SkyeCanyonPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

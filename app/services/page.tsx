@@ -129,7 +129,7 @@ const specializedServices = [
       "Comprehensive relocation assistance for moves to Las Vegas. Berkshire Hathaway HomeServices' global network of 50,000+ agents makes interstate transitions seamless.",
     highlights: [
       "Neighborhood matching",
-      "School research",
+      "School zoning lookup (CCSD)",
       "Remote buying",
       "Moving coordination",
     ],
@@ -167,7 +167,7 @@ const buyerTypes = [
     title: "California Relocators",
     href: "/buyers/california-relocator",
     description:
-      "Moving from CA? Save on state income tax and enjoy 40-60% lower home prices.",
+      "Moving from CA? Nevada has no state income tax. See recent sale prices by area.",
   },
   {
     title: "First-Time Home Buyers",
@@ -315,7 +315,7 @@ export default function ServicesPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Beyond traditional buying and selling, Dr. Jan Duffy offers
               specialized services for unique situations. Whether you're an
-              investor building a rental portfolio, a California family
+              investor building a rental portfolio, a California buyer
               relocating for tax savings, or a retiree seeking the perfect 55+
               community, these focused services ensure you receive expert
               guidance tailored to your specific needs.
@@ -600,7 +600,7 @@ export default function ServicesPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

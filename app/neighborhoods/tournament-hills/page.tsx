@@ -19,6 +19,7 @@ import {
   combineSchemas,
 } from "@/lib/schema";
 import {
+  LAST_UPDATED,
   tournamentHillsAllFaqs,
   tournamentHillsMarket,
   tournamentHillsNeighborhood,
@@ -29,9 +30,9 @@ import { agentInfo, officeInfo } from "@/lib/site-config";
 export const metadata: Metadata = {
   alternates: { canonical: '/neighborhoods/tournament-hills' },
   title:
-    "Tournament Hills Homes for Sale | TPC Summerlin Luxury | Summerlin West",
+    "Tournament Hills Homes for Sale | Next to TPC Summerlin | Summerlin 89134",
   description:
-    "Explore Tournament Hills homes for sale in guard-gated Summerlin West, Las Vegas (89134). TPC Summerlin golf community with custom luxury estates. Dr. Jan Duffy, BHHS Nevada. Call (702) 500-1955.",
+    "Tournament Hills: 134 guard-gated custom homes beside TPC Summerlin in Summerlin's The Hills South village (89134). Recent sales, HOA dues and buying tips from Dr. Jan Duffy, BHHS Nevada. Call (702) 500-1955.",
   keywords: [
     "Tournament Hills homes for sale",
     "Tournament Hills gated community Summerlin",
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
     "Tournament Hills Summerlin map",
     "Tournament Hills HOA fees",
     "Tournament Hills Las Vegas Zillow",
-    "Who lives in Tournament Hills Las Vegas",
+    "Tournament Hills custom homes",
     "TPC Summerlin real estate",
     "Tournament Hills Summerlin",
     "89134 luxury homes",
@@ -62,15 +63,14 @@ export default function TournamentHillsPage() {
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Guard-Gated Luxury · Zip {tournamentHillsMarket.zip}
+              Guard-Gated · The Hills South · ZIP {tournamentHillsMarket.zip}
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Tournament Hills Real Estate in Summerlin
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              Custom luxury homes in a guard-gated enclave surrounding TPC
-              Summerlin—Las Vegas&apos;s premier PGA Tour golf address in the
-              heart of Summerlin.
+              134 custom homes on 95.7 guard-gated acres beside TPC Summerlin,
+              where Tiger Woods won his first PGA TOUR event in 1996.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a
@@ -94,12 +94,21 @@ export default function TournamentHillsPage() {
             <div className="grid md:grid-cols-4 gap-6">
               {[
                 {
-                  label: "Active Price Band",
-                  value: tournamentHillsMarket.priceRangeFormatted,
+                  label: "Homes sold, 12 months",
+                  value: String(tournamentHillsMarket.homesSold12mo),
                 },
-                { label: "Community Type", value: "Guard-Gated" },
-                { label: "Zip Code", value: tournamentHillsMarket.zip },
-                { label: "Golf", value: "TPC Summerlin" },
+                {
+                  label: "Average sale",
+                  value: tournamentHillsMarket.averageSaleFormatted,
+                },
+                {
+                  label: "Sale price range",
+                  value: tournamentHillsMarket.salesRangeFormatted,
+                },
+                {
+                  label: "Average days on market",
+                  value: String(tournamentHillsMarket.averageDaysOnMarket),
+                },
               ].map(({ label, value }) => (
                 <div
                   key={label}
@@ -113,9 +122,10 @@ export default function TournamentHillsPage() {
               ))}
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Market data last updated {tournamentHillsMarket.lastUpdated}.
-              Price band reflects public MLS listing samples—not a computed
-              median. Contact Dr. Jan Duffy for current comps.
+              Source: {tournamentHillsMarket.source},{" "}
+              {tournamentHillsMarket.period}. With only four sales, the figure
+              is an average (total sales ÷ homes sold), not a median. Two homes
+              were listed for sale in November 2026.
             </p>
           </section>
 
@@ -125,36 +135,36 @@ export default function TournamentHillsPage() {
               Living in Tournament Hills, Summerlin
             </h2>
             <p>
-              <strong>Tournament Hills</strong> is one of Summerlin&apos;s most
-              exclusive guard-gated addresses—a collection of custom luxury
-              estates wrapped around <strong>TPC Summerlin</strong>, a PGA Tour
-              venue that hosts events including the Shriners Hospitals for
-              Children Open. Buyers who discover Tournament Hills are typically
-              relocating from coastal luxury markets, upgrading within
-              Summerlin, or seeking a golf-forward lifestyle with Red Rock
-              Canyon views and Strip access without sacrificing privacy.
+              <strong>Tournament Hills</strong> is a 95.7-acre, guard-gated
+              neighborhood of 134 custom homes in Summerlin&apos;s{" "}
+              <strong>The Hills South</strong> village. Summerlin&apos;s
+              history names it, with Eagle Hills, as one of the master
+              plan&apos;s first custom-home neighborhoods; building in the
+              village began in 1991, the same year{" "}
+              <strong>TPC Summerlin</strong> opened next door.
             </p>
             <p>
-              Unlike broader Summerlin villages with production builders,
-              Tournament Hills emphasizes architect-designed residences on
-              premium lots—many with golf course frontage, resort-style pools,
-              and indoor-outdoor living suited to the desert climate. The guard
-              gate provides controlled access valued by executives,
-              entertainers, and families who prioritize security alongside
-              location.
+              Unlike Summerlin villages built by production builders, each
+              Tournament Hills home was designed and built on its own lot, many
+              backing onto the course. The neighborhood is sold out, so every
+              purchase is a resale, and size, layout and updates vary from
+              house to house. Recent sales ran from $2.92 million to $5.8
+              million (Rechat market data, December 2025 – November 2026).
             </p>
 
             <h2 className="text-3xl font-bold text-slate-900 mb-6 mt-12 not-prose">
               TPC Summerlin & Golf Lifestyle
             </h2>
             <p>
-              TPC Summerlin is a membership-based championship course managed
-              under the TPC network. While membership is separate from
-              homeownership, living in Tournament Hills places you steps from
-              fairways where PGA Tour history was made—including Tiger
-              Woods&apos;s first PGA Tour victory. The course conditions,
-              practice facilities, and tournament atmosphere define the
-              neighborhood&apos;s character year-round.
+              TPC Summerlin is a private, non-equity club in the PGA
+              TOUR&apos;s TPC Network. Its par-72, 7,243-yard course was
+              designed by Bobby Weed with Fuzzy Zoeller as player consultant,
+              and it was the first course in Nevada certified by the Audubon
+              Cooperative Sanctuary program. Tiger Woods won his first PGA TOUR
+              event here in 1996. The course hosted the tour&apos;s Las Vegas
+              event, last called the Shriners Children&apos;s Open, until that
+              tournament ended after 2024. Membership is sold by the club and
+              is separate from owning a home in Tournament Hills.
             </p>
             <p>
               For buyers comparing{" "}
@@ -203,12 +213,13 @@ export default function TournamentHillsPage() {
                     scenic drives west of Summerlin.
                   </li>
                   <li>
-                    <strong>Bruce Trent Park, Hills Park, Pueblo Park:</strong>{" "}
-                    Local parks for trails, sports, and family outings.
+                    <strong>The Hills Park (7.7 acres):</strong> lawn
+                    amphitheater, play area, two lighted tennis courts, sand
+                    volleyball, half-court basketball, picnic ramadas.
                   </li>
                   <li>
-                    <strong>150+ Summerlin parks & trails:</strong>{" "}
-                    Master-planned open space network.
+                    <strong>Summerlin parks & trails:</strong> 300+ parks and
+                    200+ miles of trails across the master plan.
                   </li>
                 </ul>
               </div>
@@ -219,19 +230,16 @@ export default function TournamentHillsPage() {
                 </div>
                 <ul className="text-slate-600 text-sm space-y-2">
                   <li>
-                    John W. Bonner Elementary — highly rated Summerlin
-                    elementary.
+                    William R. Lummis Elementary and Ernest A. Becker, Sr.
+                    Middle School sit beside The Hills Park, next door.
                   </li>
                   <li>
-                    West Career & Technical Academy — top-ranked magnet high
-                    school.
+                    Zones change: check the home&apos;s address with CCSD&apos;s
+                    zoning search before you buy.
                   </li>
                   <li>
-                    Patricia A. Bendorf Elementary and other 9/10+ GreatSchools
-                    options nearby.
-                  </li>
-                  <li>
-                    Private: The Meadows School, Bishop Gorman (short drive).
+                    Private schools in the area include The Meadows School and
+                    Bishop Gorman High School.
                   </li>
                 </ul>
               </div>
@@ -260,25 +268,25 @@ export default function TournamentHillsPage() {
               Adjacent Summerlin Villages
             </h2>
             <p>
-              Tournament Hills sits among established Summerlin villages
-              including The Vistas, The Paseos, The Cliffs, and Eagle Hills—each
-              with distinct price points and housing stock. Dr. Jan Duffy helps
-              buyers tour multiple villages in one day so you understand how
-              Tournament Hills compares before you write an offer.
+              Tournament Hills shares The Hills South village with Eagle Hills,
+              Summerlin&apos;s other first custom-home neighborhood, plus the
+              Summerlin Library and Performing Arts Center and the Donald W.
+              Reynolds Cultural Center, home of Nevada Ballet Theatre. The
+              Hills village and The Hills Park are next door. Dr. Jan Duffy can
+              tour several nearby neighborhoods in one day so you can compare
+              before you write an offer.
             </p>
 
             <h2 className="text-3xl font-bold text-slate-900 mb-6 mt-12 not-prose">
               Buying or Selling in Tournament Hills
             </h2>
             <p>
-              Ultra-luxury Summerlin transactions require off-market awareness,
-              accurate golf-front comps, and negotiation experience with
-              discretionary sellers. As a{" "}
+              With only four sales in the past 12 months, there is rarely a
+              close match for any one Tournament Hills home. Pricing means
+              comparing golf frontage, lot size, square footage and updates
+              against the few recent sales and the homes listed now. As a{" "}
               <strong>Berkshire Hathaway HomeServices</strong> agent, Dr. Jan
-              Duffy combines local guard-gated expertise with a globally trusted
-              brand—critical when you are competing for a one-of-a-kind
-              Tournament Hills estate or positioning your home for qualified
-              buyers.
+              Duffy prepares that comparison for buyers and sellers.
             </p>
             <p>
               Request a private consultation for a current MLS snapshot,{" "}
@@ -389,7 +397,7 @@ export default function TournamentHillsPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: {tournamentHillsMarket.lastUpdated}
+          Last Updated: {LAST_UPDATED}
         </div>
       </main>
       <Footer />

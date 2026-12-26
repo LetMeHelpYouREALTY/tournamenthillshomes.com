@@ -41,7 +41,7 @@ const faqSchema = {
       name: "How accurate are online home value estimates like Zillow's Zestimate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Online estimates like Zillow's Zestimate can be off by 5-15% or more, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
+        text: "Online estimates like Zillow's Zestimate can miss by a wide margin, especially in neighborhoods like Tournament Hills where only a handful of custom homes sell each year. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
       },
     },
     {
@@ -65,7 +65,7 @@ const faqSchema = {
       name: "Is a home valuation the same as an appraisal?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. A home valuation or CMA (Comparative Market Analysis) is a real estate agent's estimate based on market data. An appraisal is a formal valuation by a licensed appraiser, typically required by lenders. CMAs are free and useful for listing decisions; appraisals cost $400-600 and are required for financing.",
+        text: "No. A home valuation or CMA (Comparative Market Analysis) is a real estate agent's estimate based on market data. An appraisal is a formal valuation by a licensed appraiser, typically required by lenders. CMAs are free and useful for listing decisions; appraisals are paid for and are usually required for financing.",
       },
     },
   ],
@@ -137,8 +137,8 @@ export default function HomeValuationPage() {
                   Why Request a BHHS Valuation?
                 </h2>
                 <p className="text-slate-300 mb-6">
-                  Online estimators like Zillow's "Zestimate" can be off by 10%
-                  or more—that's $45,000+ on a typical Las Vegas home. Dr. Jan
+                  Online estimators like Zillow&apos;s &ldquo;Zestimate&rdquo; can
+                  miss by a wide margin when few similar homes have sold. Dr. Jan
                   Duffy provides a comprehensive market analysis using current
                   MLS data, recent comparable sales, and her expertise serving
                   Las Vegas since 2008. The result? Accurate pricing that helps
@@ -210,8 +210,8 @@ export default function HomeValuationPage() {
             <div className="prose prose-lg max-w-none text-slate-700">
               <p>
                 If you've checked Zillow, Redfin, or other online home value
-                tools, you've likely noticed the estimates can vary
-                wildly—sometimes by $50,000 or more. That's because these
+                tools, you&apos;ve likely noticed the estimates can vary
+                widely from site to site. That&apos;s because these
                 automated valuation models (AVMs) rely on algorithms that can't
                 see inside your home or understand the nuances of the Las Vegas
                 market.
@@ -304,9 +304,10 @@ export default function HomeValuationPage() {
                   Location & Neighborhood
                 </h3>
                 <p className="text-slate-600 text-sm">
-                  Summerlin commands 20-40% premiums over comparable homes in
-                  other areas. School zones, HOA quality, and proximity to
-                  amenities significantly impact value.
+                  The neighborhood sets the range. In the 12 months to November
+                  2026, Tournament Hills sales averaged about $4.01 million,
+                  while the ZIP 89134 November median was $444,944 (Rechat
+                  market data). HOA dues and amenities matter too.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
@@ -324,8 +325,8 @@ export default function HomeValuationPage() {
                   Upgrades & Condition
                 </h3>
                 <p className="text-slate-600 text-sm">
-                  Updated kitchens and bathrooms return 60-80% of investment.
-                  Flooring, paint, fixtures, and overall maintenance affect
+                  Updated kitchens and bathrooms usually help, though few
+                  projects return their full cost. Flooring, paint, fixtures, and overall maintenance affect
                   buyer perception and offers.
                 </p>
               </div>
@@ -336,9 +337,10 @@ export default function HomeValuationPage() {
                 </h3>
                 <p className="text-slate-600 text-sm">
                   Interest rates, inventory levels, and seasonal demand
-                  fluctuate. Dr. Jan Duffy factors current conditions in
-                  Tournament Hills and Summerlin when recommending a list price
-                  and marketing timeline.
+                  fluctuate. Only four Tournament Hills homes sold in the 12
+                  months to November 2026, and the valley had nearly 7 months
+                  of supply (Rechat; Las Vegas REALTORS®). Dr. Jan Duffy factors
+                  these in when recommending a list price and timeline.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
@@ -347,8 +349,8 @@ export default function HomeValuationPage() {
                   Lot Characteristics
                 </h3>
                 <p className="text-slate-600 text-sm">
-                  Lot size, views, privacy, and outdoor features like pools add
-                  5-15% to value. Corner lots, cul-de-sacs, and premium
+                  Lot size, golf course frontage, views, privacy, and outdoor
+                  features like pools affect value. Corner lots, cul-de-sacs, and premium
                   positions command higher prices.
                 </p>
               </div>
@@ -459,7 +461,7 @@ export default function HomeValuationPage() {
               {[
                 {
                   q: "How accurate are online home value estimates like Zillow's Zestimate?",
-                  a: "Online estimates like Zillow's Zestimate can be off by 5-15% or more, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
+                  a: "Online estimates like Zillow's Zestimate can miss by a wide margin, especially in neighborhoods like Tournament Hills where only a handful of custom homes sell each year. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
                 },
                 {
                   q: "What factors affect my Las Vegas home's value?",
@@ -471,7 +473,7 @@ export default function HomeValuationPage() {
                 },
                 {
                   q: "Is a home valuation the same as an appraisal?",
-                  a: "No. A home valuation or CMA (Comparative Market Analysis) is a real estate agent's estimate based on market data. An appraisal is a formal valuation by a licensed appraiser, typically required by lenders. CMAs are free and useful for listing decisions; appraisals cost $400-600 and are required for financing.",
+                  a: "No. A home valuation or CMA (Comparative Market Analysis) is a real estate agent's estimate based on market data. An appraisal is a formal valuation by a licensed appraiser, typically required by lenders. CMAs are free and useful for listing decisions; appraisals are paid for and are usually required for financing.",
                 },
                 {
                   q: "Do I need to have my home ready to show for a valuation?",
@@ -518,6 +520,9 @@ export default function HomeValuationPage() {
               Berkshire Hathaway HomeServices Nevada Properties
             </p>
           </section>
+        </div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

@@ -1,5 +1,5 @@
 // Site Configuration - tournamenthillshomes.com
-// Tournament Hills | Summerlin West | Dr. Jan Duffy | BHHS Nevada Properties
+// Tournament Hills | The Hills South, Summerlin | Dr. Jan Duffy | BHHS Nevada Properties
 
 export const SITE_DOMAIN = "tournamenthillshomes.com";
 
@@ -7,14 +7,14 @@ export const siteConfig = {
   name: "Tournament Hills Homes",
   domain: SITE_DOMAIN,
   fullName: "Berkshire Hathaway HomeServices Nevada Properties",
-  tagline: "Tournament Hills Homes for Sale in Summerlin West",
+  tagline: "Tournament Hills Homes for Sale in Summerlin",
   brandLine:
     "Tournament Hills Homes for Sale | Dr. Jan Duffy | Berkshire Hathaway HomeServices Nevada Properties",
   brandName: "Berkshire Hathaway HomeServices",
   shortName: "BHHS",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? `https://www.${SITE_DOMAIN}`,
   description:
-    "Search Tournament Hills homes for sale in Summerlin West, Las Vegas. Luxury golf community listings and expert guidance from Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties.",
+    "Search Tournament Hills homes for sale in Summerlin, Las Vegas (89134). Guard-gated custom homes next to TPC Summerlin and expert guidance from Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties.",
   primaryNeighborhood: "Tournament Hills",
 };
 
@@ -41,47 +41,9 @@ export const officeInfo = {
   phoneTel: "tel:+17025001955",
 };
 
-// Market Statistics (Updated January 2026)
-export const marketStats = {
-  lastUpdated: "January 2026",
-  lasVegas: {
-    medianPrice: 450000,
-    medianPriceFormatted: "$450,000",
-    yearOverYearChange: "+4.2%",
-    daysOnMarket: 28,
-    activeListings: 4850,
-    closedSales: 2340,
-    inventoryMonths: 2.1,
-  },
-  henderson: {
-    medianPrice: 485000,
-    medianPriceFormatted: "$485,000",
-    yearOverYearChange: "+5.1%",
-    daysOnMarket: 24,
-    activeListings: 1280,
-  },
-  summerlin: {
-    medianPrice: 625000,
-    medianPriceFormatted: "$625,000",
-    yearOverYearChange: "+6.8%",
-    daysOnMarket: 22,
-    luxuryMedian: 1200000,
-    luxuryMedianFormatted: "$1.2M",
-  },
-  tournamentHills: {
-    priceRangeFormatted: "$3.5M – $7M+",
-    zip: "89134",
-    communityType: "Guard-gated luxury golf community",
-    lastUpdated: "June 2026",
-  },
-  luxury: {
-    medianPrice: 1200000,
-    medianPriceFormatted: "$1.2M",
-    activeListings: 890,
-    daysOnMarket: 45,
-    pricePerSqFt: 385,
-  },
-};
+// Market figures live in lib/tournament-hills-content.ts, each with its
+// source and date (Rechat market data, Las Vegas REALTORS®). Do not add
+// figures here without a source.
 
 // Agent Stats
 export const agentStats = {
@@ -107,10 +69,9 @@ export const neighborhoods = [
     name: "Tournament Hills",
     slug: "tournament-hills",
     description:
-      "Guard-gated luxury golf community in Summerlin West near TPC Las Vegas",
-    medianPrice: "From $3.5M",
+      "Guard-gated custom-home neighborhood in Summerlin's The Hills South village, next to TPC Summerlin",
     highlights: [
-      "TPC Las Vegas golf",
+      "Next to TPC Summerlin",
       "Guard-gated",
       "Strip views",
       "Custom estates",
@@ -121,15 +82,13 @@ export const neighborhoods = [
     slug: "summerlin",
     description:
       "Master-planned community with parks, trails, and nearby public schools",
-    medianPrice: "$625,000",
-    highlights: ["Red Rock views", "150+ parks", "Nearby public schools", "Golf courses"],
+    highlights: ["Red Rock views", "300+ parks", "Nearby public schools", "Golf courses"],
   },
   {
     name: "Henderson",
     slug: "henderson",
     description:
       "Nevada's second-largest city with master-planned neighborhoods",
-    medianPrice: "$485,000",
     highlights: [
       "Public crime data online",
       "Nearby public schools",
@@ -140,17 +99,14 @@ export const neighborhoods = [
   {
     name: "Green Valley",
     slug: "green-valley",
-    description: "Established Henderson community with mature landscaping",
-    medianPrice: "$520,000",
+    description: "Henderson neighborhood with mature landscaping",
     highlights: ["Golf courses", "Walking trails", "Shopping", "Parks"],
   },
   {
     name: "The Ridges",
     slug: "the-ridges",
     description: "Ultra-luxury guard-gated community in Summerlin",
-    medianPrice: "$2.5M",
     highlights: [
-      "Celebrity homes",
       "Custom estates",
       "Bear's Best Golf",
       "Strip views",
@@ -160,7 +116,6 @@ export const neighborhoods = [
     name: "Southern Highlands",
     slug: "southern-highlands",
     description: "Master-planned luxury community with championship golf",
-    medianPrice: "$750,000",
     highlights: [
       "Golf community",
       "Guard-gated",
@@ -172,7 +127,6 @@ export const neighborhoods = [
     name: "North Las Vegas",
     slug: "north-las-vegas",
     description: "Rapidly growing area with affordable new construction",
-    medianPrice: "$385,000",
     highlights: [
       "New construction",
       "Affordable",
@@ -184,7 +138,6 @@ export const neighborhoods = [
     name: "Skye Canyon",
     slug: "skye-canyon",
     description: "Newer master-planned community in northwest Las Vegas",
-    medianPrice: "$550,000",
     highlights: [
       "New homes",
       "Mountain views",
@@ -196,14 +149,12 @@ export const neighborhoods = [
     name: "Centennial Hills",
     slug: "centennial-hills",
     description: "Northwest Las Vegas community with mountain proximity",
-    medianPrice: "$495,000",
     highlights: ["Mountain access", "Parks", "Shopping"],
   },
   {
     name: "Inspirada",
     slug: "inspirada",
     description: "Henderson master-planned community with resort-style living",
-    medianPrice: "$525,000",
     highlights: [
       "Resort pools",
       "Walking trails",
@@ -215,7 +166,6 @@ export const neighborhoods = [
     name: "Mountains Edge",
     slug: "mountains-edge",
     description: "Southwest Las Vegas master-planned community",
-    medianPrice: "$475,000",
     highlights: [
       "Mountain views",
       "Parks",
@@ -342,7 +292,7 @@ export const commonFAQs = {
     {
       question: "How long will it take to sell my home?",
       answer:
-        "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
+        "It depends on price, condition and the neighborhood. Across the Las Vegas Valley, 69.2% of single-family homes sold in November 2026 sold within 60 days (Las Vegas REALTORS®). Overpriced homes can sit for months.",
     },
     {
       question: "What do I need to do to prepare my home for sale?",

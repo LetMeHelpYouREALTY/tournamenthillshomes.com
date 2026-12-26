@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Las Vegas neighborhoods",
     "Henderson communities",
     "Summerlin real estate",
-    "best neighborhoods Las Vegas",
+    "Las Vegas neighborhood guide",
     "where to live Las Vegas",
   ],
 };
@@ -22,152 +22,112 @@ const neighborhoods = [
   {
     name: "Tournament Hills",
     slug: "tournament-hills",
-    medianPrice: "From $3.5M",
-    priceChange: "Luxury",
+    price: "$4.01M",
+    priceNote: "12-mo average, 4 sales",
     description:
-      "Guard-gated luxury golf community surrounding TPC Summerlin in central Summerlin",
-    highlights: ["TPC Summerlin", "Guard-Gated", "Custom Estates", "89134"],
-    bestFor: "Luxury buyers, golf enthusiasts, executives",
+      "134 guard-gated custom homes beside the private TPC Summerlin course in The Hills South village",
+    highlights: ["TPC Summerlin", "Guard-Gated", "Custom Homes", "89134"],
+    features: "Custom homes, golf frontage, guard gate",
   },
   {
     name: "Summerlin",
     slug: "summerlin",
-    medianPrice: "$625,000",
-    priceChange: "+6.8%",
+    price: "$472,500",
+    priceNote: "Median, Nov 2026",
     description:
-      "Premier master-planned community with parks, trails, and nearby public schools",
-    highlights: [
-      "150+ Parks",
-      "Nearby Public Schools",
-      "Red Rock Views",
-      "Downtown Summerlin",
-    ],
-    bestFor: "Families, professionals, outdoor enthusiasts",
+      "22,500-acre master plan on the west side of Las Vegas, next to Red Rock Canyon",
+    highlights: ["300+ Parks", "200+ Miles of Trails", "Red Rock Views", "Downtown Summerlin"],
+    features: "Parks, trails, golf, Red Rock Canyon access",
   },
   {
     name: "Henderson",
     slug: "henderson",
-    medianPrice: "$485,000",
-    priceChange: "+5.1%",
+    price: "$472,375",
+    priceNote: "Median, Nov 2026",
     description:
-      "Nevada's second-largest city known for parks, schools, and master-planned living",
-    highlights: [
-      "Public Crime Maps",
-      "Nearby Public Schools",
-      "Lake Las Vegas",
-      "Green Valley",
-    ],
-    bestFor: "Families, retirees, commuters",
+      "Nevada's second-largest city, with master-planned neighborhoods and Lake Las Vegas",
+    highlights: ["Public Crime Maps", "City Parks", "Lake Las Vegas", "Green Valley"],
+    features: "Condos to custom homes, city parks, commutes to the airport",
   },
   {
     name: "Green Valley",
     slug: "green-valley",
-    medianPrice: "$520,000",
-    priceChange: "+4.8%",
+    price: "$415,000",
+    priceNote: "Median, Nov 2026",
     description:
-      "Established Henderson community with mature landscaping and excellent amenities",
-    highlights: [
-      "Golf Courses",
-      "Walking Trails",
-      "The District",
-      "Mature Trees",
-    ],
-    bestFor: "Established families, golfers, professionals",
+      "Henderson neighborhoods with mature landscaping near The District at Green Valley Ranch",
+    highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
+    features: "Mature landscaping, larger lots, townhomes and single-family homes",
   },
   {
     name: "The Ridges",
     slug: "the-ridges",
-    medianPrice: "$2,500,000",
-    priceChange: "+8.5%",
+    price: "$3.34M",
+    priceNote: "12-mo average, 56 sales",
     description:
-      "Ultra-luxury guard-gated community with custom estates and celebrity residents",
-    highlights: [
-      "Guard-Gated",
-      "Custom Estates",
-      "Bear's Best Golf",
-      "Strip Views",
-    ],
-    bestFor: "Luxury buyers, celebrities, executives",
+      "Guard-gated Summerlin community of semi-custom and custom homes and lots",
+    highlights: ["Guard-Gated", "Custom Homes", "Bear's Best Golf", "Strip Views"],
+    features: "Custom homes, large lots, guard gate",
   },
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
-    medianPrice: "$750,000",
-    priceChange: "+7.2%",
+    price: "$1.07M",
+    priceNote: "12-mo average, 264 sales",
     description:
-      "Master-planned luxury community with championship golf and mountain views",
-    highlights: [
-      "Golf Community",
-      "Guard-Gated",
-      "Mountain Views",
-      "Luxury Amenities",
-    ],
-    bestFor: "Golfers, luxury buyers, families",
+      "Southwest master-planned community with golf, guard-gated sections and mountain views",
+    highlights: ["Golf Community", "Guard-Gated Sections", "Mountain Views", "Parks"],
+    features: "Golf course lots, 4–5 bedroom homes, guard-gated sections",
   },
   {
     name: "North Las Vegas",
     slug: "north-las-vegas",
-    medianPrice: "$385,000",
-    priceChange: "+3.2%",
+    price: "$408,000",
+    priceNote: "Median, Nov 2026",
     description:
-      "Rapidly growing area with affordable new construction communities",
-    highlights: [
-      "New Construction",
-      "Affordable",
-      "Growing Area",
-      "Parks Nearby",
-    ],
-    bestFor: "First-time buyers, move-up buyers, investors",
+      "Growing city with newer subdivisions and prices below the valley median",
+    highlights: ["New Construction", "Below Valley Median", "Growing Area", "Parks Nearby"],
+    features: "Newer homes, builder communities, I-215 access",
   },
   {
     name: "Skye Canyon",
     slug: "skye-canyon",
-    medianPrice: "$550,000",
-    priceChange: "+5.5%",
+    price: "$549,000",
+    priceNote: "Median, Nov 2026",
     description:
       "Newer master-planned community in northwest Las Vegas with mountain views",
-    highlights: ["New Homes", "Mountain Views", "Skye Center", "Nearby public schools"],
-    bestFor: "Move-up buyers, outdoor enthusiasts, commuters",
+    highlights: ["New Homes", "Mountain Views", "Skye Center", "Trails"],
+    features: "Newer homes, Skye Center pools and courts, trails",
   },
   {
     name: "Centennial Hills",
     slug: "centennial-hills",
-    medianPrice: "$495,000",
-    priceChange: "+4.8%",
+    price: "$470,000",
+    priceNote: "Median, Nov 2026",
     description:
-      "Northwest Las Vegas community with mountain proximity and family amenities",
+      "Northwest Las Vegas area along US-95 with mountain views and city parks",
     highlights: ["Mountain Access", "Parks", "Shopping"],
-    bestFor: "Families, outdoor lovers, professionals",
+    features: "Mature landscaping, Centennial Center shopping, US-95 access",
   },
   {
     name: "Inspirada",
     slug: "inspirada",
-    medianPrice: "$525,000",
-    priceChange: "+5.0%",
+    price: "$500,000",
+    priceNote: "Median, Nov 2026",
     description:
-      "Henderson master-planned community with resort-style living and modern homes",
-    highlights: [
-      "Resort Pools",
-      "Walking Trails",
-      "New Construction",
-      "Nearby public schools",
-    ],
-    bestFor: "Families, active adults, new home buyers",
+      "Henderson master-planned community with community pools, trails and parks",
+    highlights: ["Resort Pools", "Walking Trails", "New Construction", "Parks"],
+    features: "Community pools, trails, homes from several builders",
   },
   {
     name: "Mountains Edge",
     slug: "mountains-edge",
-    medianPrice: "$475,000",
-    priceChange: "+4.5%",
+    price: "$482,450",
+    priceNote: "Median, Nov 2026",
     description:
-      "Southwest Las Vegas master-planned community with mountain views and parks",
-    highlights: [
-      "Mountain Views",
-      "Parks",
-      "Growing Area",
-      "Affordable Luxury",
-    ],
-    bestFor: "Families, commuters, value-seekers",
+      "Southwest Las Vegas master plan with Exploration Peak Park and mountain views",
+    highlights: ["Mountain Views", "Exploration Peak Park", "Trails", "I-215 Access"],
+    features: "Parks and trails, mountain views, I-215 access",
   },
 ];
 
@@ -186,9 +146,11 @@ export default function NeighborhoodsPage() {
               Las Vegas & Henderson Neighborhoods
             </h1>
             <p className="text-xl text-slate-600">
-              Explore the best communities in Southern Nevada with Dr. Jan
-              Duffy, your <strong>Berkshire Hathaway HomeServices</strong>{" "}
-              neighborhood expert
+              Explore Southern Nevada communities with Dr. Jan Duffy, your{" "}
+              <strong>Berkshire Hathaway HomeServices</strong> neighborhood
+              guide. Prices are from Rechat market data: November 2026 medians,
+              or 12-month averages (December 2025 – November 2026) where too
+              few homes sell for a monthly median.
             </p>
           </div>
 
@@ -207,15 +169,15 @@ export default function NeighborhoodsPage() {
                         {neighborhood.name}
                       </h2>
                       <p className="text-sm text-slate-500">
-                        {neighborhood.bestFor}
+                        {neighborhood.features}
                       </p>
                     </div>
                     <div className="text-right">
                       <div className="font-bold text-slate-900">
-                        {neighborhood.medianPrice}
+                        {neighborhood.price}
                       </div>
-                      <div className="text-sm text-green-600">
-                        {neighborhood.priceChange} YoY
+                      <div className="text-xs text-slate-500">
+                        {neighborhood.priceNote}
                       </div>
                     </div>
                   </div>
@@ -272,8 +234,8 @@ export default function NeighborhoodsPage() {
                 <GraduationCap className="h-12 w-12 text-blue-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-2">School Research</h3>
                 <p className="text-slate-400 text-sm">
-                  Detailed school district information, ratings, and enrollment
-                  guidance
+                  Help checking any home&apos;s school zoning with the Clark
+                  County School District
                 </p>
               </div>
               <div className="text-center">
@@ -311,7 +273,7 @@ export default function NeighborhoodsPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

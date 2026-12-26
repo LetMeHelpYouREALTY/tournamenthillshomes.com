@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title:
     "Berkshire Hathaway HomeServices The Ridges | Las Vegas Luxury Real Estate",
   description:
-    "Find luxury homes in The Ridges with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Summerlin's most exclusive guard-gated community. Median price $2.5M. Call (702) 500-1955.",
+    "Find luxury homes in The Ridges with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy covers this guard-gated Summerlin community. 56 sales in the 12 months to November 2026 (Rechat). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices The Ridges",
     "The Ridges homes for sale",
@@ -25,10 +25,10 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in The Ridges?",
+      name: "What do homes in The Ridges sell for?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, The Ridges median home price is $2.5 million. Properties range from $1.5 million for smaller homes to over $15 million for custom estates with Strip and Red Rock views.",
+        text: "From December 2025 through November 2026, 56 homes sold in The Ridges at an average of about $3.34 million (total sales divided by homes sold) and about $662 a square foot, and 50 were listed for sale in November 2026 (Rechat market data, area \"The Ridges\"). With only 3 to 7 sales a month, a monthly median is not meaningful.",
       },
     },
     {
@@ -41,10 +41,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "What celebrities and executives live in The Ridges?",
+      name: "What kind of homes are in The Ridges?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "While privacy prevents naming residents, The Ridges is known for attracting professional athletes, entertainment executives, casino industry leaders, and high-net-worth individuals seeking privacy and luxury in Las Vegas.",
+        text: "The Ridges is a guard-gated community of semi-custom and custom homes and custom lots in Summerlin. Sales in the 12 months to November 2026 averaged about $662 a square foot (Rechat market data), and home size, lot and views vary widely.",
       },
     },
     {
@@ -101,34 +101,37 @@ export default function TheRidgesPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              The Ridges Luxury Market | January 2026
+              The Ridges Luxury Market | 12 Months to November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $2.5M
+                  56
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  67 Days
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  $3.34M
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-slate-300 text-sm">Average Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">42</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  ~$662
+                </div>
+                <div className="text-slate-300 text-sm">Average Price per Sq Ft</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +8.2%
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  50
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Homes for Sale, Nov.</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Source: Rechat market data, area “The Ridges”, all residential, December 2025 – November 2026. Average = total sales ÷ homes sold, weighted by each month’s sales.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -149,9 +152,9 @@ export default function TheRidgesPage() {
                 matches The Ridges' standard of excellence.
               </p>
               <p>
-                The Ridges comprises six distinctive villages—Bear's Best,
-                Falcon Ridge, Azure, Talon Ridge, Silver Ridge, and Eagle
-                Hills—each offering its own character while maintaining the
+                The Ridges includes several neighborhoods—among them Falcon
+                Ridge, Azure, Talon Ridge and Silver Ridge, with Bear&apos;s
+                Best Golf Club next door—each offering its own character while maintaining the
                 community's legendary standards. With only 900 home sites across
                 793 acres, exclusivity is built into The Ridges' DNA. Strict
                 architectural guidelines ensure that every home meets the
@@ -188,9 +191,7 @@ export default function TheRidgesPage() {
                     patrols, giving residents the peace of mind they expect at
                     this price point. The community's exclusivity—only 900 homes
                     across nearly 800 acres—ensures privacy that's impossible to
-                    find in higher-density developments. Many residents include
-                    celebrities, executives, and individuals for whom privacy is
-                    non-negotiable.
+                    find in higher-density developments.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -214,14 +215,14 @@ export default function TheRidgesPage() {
 
               {/* The Six Villages */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
-                The Six Villages of The Ridges
+                Neighborhoods Within The Ridges
               </h3>
               <div className="not-prose grid md:grid-cols-2 lg:grid-cols-3 gap-4">
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Bear's Best</h5>
                   <p className="text-slate-600 text-sm">
                     Surrounds Bear's Best Golf Club. Premium golf course lots
-                    with Strip and mountain views. $2M-$8M.
+                    with Strip and mountain views.
                   </p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
@@ -230,21 +231,21 @@ export default function TheRidgesPage() {
                   </h5>
                   <p className="text-slate-600 text-sm">
                     Elevated position with panoramic views. Custom estates on
-                    large lots. $2.5M-$10M.
+                    large lots.
                   </p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Azure</h5>
                   <p className="text-slate-600 text-sm">
                     Contemporary architecture with dramatic Strip views. Modern
-                    luxury homes. $1.8M-$5M.
+                    luxury homes.
                   </p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Talon Ridge</h5>
                   <p className="text-slate-600 text-sm">
                     Semi-custom homes with Red Rock backdrop. Entry to The
-                    Ridges lifestyle. $1.5M-$3M.
+                    Ridges lifestyle.
                   </p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
@@ -253,14 +254,6 @@ export default function TheRidgesPage() {
                   </h5>
                   <p className="text-slate-600 text-sm">
                     Exclusive custom lot community. Architectural masterpieces.
-                    $3M-$15M.
-                  </p>
-                </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-5">
-                  <h5 className="font-bold text-slate-900 mb-2">Eagle Hills</h5>
-                  <p className="text-slate-600 text-sm">
-                    Newest village with modern designs. Desert contemporary
-                    style. $2M-$6M.
                   </p>
                 </div>
               </div>
@@ -374,8 +367,9 @@ export default function TheRidgesPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  The Ridges is served by public schools in the Palo
-                  Verde cluster, plus Las Vegas's finest private school options:
+                  The Ridges is in the Clark County School District. Schools in
+                  and near the area include the ones below; zones change, so
+                  check any address with CCSD&apos;s zoning search.
                 </p>
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
@@ -383,8 +377,8 @@ export default function TheRidgesPage() {
                       Public Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Palo Verde High School (8/10)</li>
-                      <li>• Sig Rogich Middle School (9/10)</li>
+                      <li>• Palo Verde High School</li>
+                      <li>• Sig Rogich Middle School</li>
                       <li>• Marion Earl Elementary</li>
                       <li>• Helen Smith Elementary</li>
                     </ul>
@@ -404,15 +398,12 @@ export default function TheRidgesPage() {
               </div>
 
               <p className="mt-8">
-                The current Ridges market shows{" "}
-                <strong>42 active listings</strong> with homes averaging
-                <strong> 67 days on market</strong>—longer than the valley
-                average, reflecting the careful consideration luxury buyers give
-                to properties at this level. The median price of
-                <strong> $2.5 million</strong> represents exceptional value
-                compared to comparable communities in California or Hawaii.
-                Properties range from $1.5 million to over $15 million for the
-                most spectacular custom estates.
+                From December 2025 through November 2026,{" "}
+                <strong>56 homes sold</strong> in The Ridges at an average of
+                about <strong>$3.34 million</strong>, with an average of about{" "}
+                <strong>49 days on market</strong>, and 50 homes were for sale
+                in November 2026 (Rechat market data). Monthly sales range from
+                3 to 7 homes, so each home needs its own price study.
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in
@@ -454,13 +445,14 @@ export default function TheRidgesPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in The Ridges?
+                  What do homes in The Ridges sell for?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, The Ridges median home price is $2.5
-                  million. Properties range from $1.5 million for smaller homes
-                  to over $15 million for custom estates with Strip and Red Rock
-                  views.
+                  From December 2025 through November 2026, 56 homes sold in
+                  The Ridges at an average of about $3.34 million and about $662
+                  a square foot, and 50 were listed for sale in November 2026
+                  (Rechat market data). With only 3 to 7 sales a month, a
+                  monthly median is not meaningful.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -476,13 +468,14 @@ export default function TheRidgesPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What celebrities and executives live in The Ridges?
+                  What kind of homes are in The Ridges?
                 </h3>
                 <p className="text-slate-600">
-                  While privacy prevents naming residents, The Ridges is known
-                  for attracting professional athletes, entertainment
-                  executives, casino industry leaders, and high-net-worth
-                  individuals seeking privacy and luxury in Las Vegas.
+                  The Ridges is a guard-gated community of semi-custom and
+                  custom homes and custom lots in Summerlin. Sales in the 12
+                  months to November 2026 averaged about $662 a square foot
+                  (Rechat market data), and home size, lot and views vary
+                  widely.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -523,7 +516,7 @@ export default function TheRidgesPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

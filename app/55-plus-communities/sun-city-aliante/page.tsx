@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title:
     "Sun City Aliante Homes for Sale | Most Affordable Sun City | Dr. Jan Duffy",
   description:
-    "Sun City Aliante - the most affordable Sun City in Las Vegas. Homes from $280K-$550K with full amenities. 18-hole golf course, pools, fitness center. Dr. Jan Duffy, BHHS. Call (702) 500-1955.",
+    "Sun City Aliante: 104 sales in the 12 months to November 2026 averaged about $380,529 (Rechat), the lowest of Las Vegas's three Sun Cities. 18-hole golf course, pools, fitness center. Dr. Jan Duffy, BHHS. Call (702) 500-1955.",
   keywords: [
     "Sun City Aliante homes for sale",
     "Sun City Aliante Las Vegas",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sun City Aliante - Most Affordable Sun City in Las Vegas",
     description:
-      "Full amenities at the lowest price point. Golf, pools, fitness, 100+ clubs. From $280K. Dr. Jan Duffy, BHHS Nevada Properties.",
+      "Full amenities: golf, pools, fitness, 100+ clubs. 12-month average sale about $380,529 (Rechat). Dr. Jan Duffy, BHHS Nevada Properties.",
     type: "website",
   },
 };
@@ -91,7 +91,7 @@ export default function SunCityAliantePage() {
             </h1>
             <p className="text-xl text-slate-600">
               Full Sun City amenities at the best value. Golf, pools, fitness,
-              and 100+ clubs—from $280K.
+              and 100+ clubs.
             </p>
           </div>
 
@@ -103,15 +103,17 @@ export default function SunCityAliantePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  $280K-$550K
+                  $380,529
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">
+                  Average Sale, 12 mo. (104 sales)
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  $140-$175
+                  30
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-slate-300 text-sm">For Sale, Nov 2026</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">2,800+</div>
@@ -124,6 +126,9 @@ export default function SunCityAliantePage() {
                 <div className="text-slate-300 text-sm">Age Requirement</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Sales figures: Rechat market data, area &ldquo;Sun City Aliante&rdquo;, all residential, December 2025 – November 2026. Average = total sales ÷ homes sold.
+            </p>
           </section>
 
           {/* About */}
@@ -180,10 +185,10 @@ export default function SunCityAliantePage() {
                         Sun City Aliante
                       </div>
                       <div className="text-xl font-bold text-green-600">
-                        From $280K
+                        $380,529 avg.
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $140-$175/mo
+                        12 mo. to Nov 2026, Rechat
                       </div>
                     </div>
                     <div className="bg-white rounded-lg p-4">
@@ -191,10 +196,10 @@ export default function SunCityAliantePage() {
                         Sun City Summerlin
                       </div>
                       <div className="text-xl font-bold text-slate-600">
-                        From $320K
+                        $504,434 avg.
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $155-$195/mo
+                        12 mo. to Nov 2026, Rechat
                       </div>
                     </div>
                     <div className="bg-white rounded-lg p-4">
@@ -202,10 +207,10 @@ export default function SunCityAliantePage() {
                         Sun City Anthem
                       </div>
                       <div className="text-xl font-bold text-slate-600">
-                        From $350K
+                        $635,721 avg.
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $180-$230/mo
+                        12 mo. to Nov 2026, Rechat
                       </div>
                     </div>
                   </div>
@@ -340,11 +345,12 @@ export default function SunCityAliantePage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Lowest entry price of any Sun City
+                    Lowest average sale of the three Sun Cities
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    Homes starting around $280K—$40K-$70K less than other Sun
-                    City communities
+                    About $380,529 over the 12 months to November 2026, against
+                    about $504,434 in Sun City Summerlin and $635,721 in Sun
+                    City Anthem (Rechat market data)
                   </p>
                 </div>
               </div>
@@ -352,10 +358,11 @@ export default function SunCityAliantePage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Lowest HOA fees in the Sun City family
+                    One association covers the amenities
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    $140-$175/month—up to $75/month less than other communities
+                    Dues change each year; get the current amount from the
+                    resale package
                   </p>
                 </div>
               </div>
@@ -438,7 +445,7 @@ export default function SunCityAliantePage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

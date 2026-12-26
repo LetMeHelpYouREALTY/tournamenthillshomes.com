@@ -77,31 +77,30 @@ export default function MoveUpSellerPage() {
             </h2>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">$100K-$250K+</div>
-                <div className="text-green-100">Typical Equity Gain</div>
+                <div className="text-4xl font-bold mb-2">$476,000</div>
+                <div className="text-green-100">Valley Single-Family Median</div>
                 <div className="text-sm text-green-200 mt-2">
-                  For 2015-2021 purchases
+                  November 2026, down 2.7% from a year earlier
                 </div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">4 Months</div>
-                <div className="text-green-100">Current Inventory</div>
+                <div className="text-4xl font-bold mb-2">~7 Months</div>
+                <div className="text-green-100">Supply of Homes</div>
                 <div className="text-sm text-green-200 mt-2">
-                  Your purchase is easier
+                  More choice for your next purchase
                 </div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">28 Days</div>
-                <div className="text-green-100">Avg. Days to Sell</div>
+                <div className="text-4xl font-bold mb-2">69.2%</div>
+                <div className="text-green-100">Sold Within 60 Days</div>
                 <div className="text-sm text-green-200 mt-2">
-                  Priced-right homes
+                  Single-family homes, November 2026
                 </div>
               </div>
             </div>
             <p className="text-center text-green-100 text-lg">
-              If you bought between 2015-2021, you likely have significant
-              equity to leverage.
-              <strong> We help you access it strategically.</strong>
+              Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®.
+              <strong> Dr. Jan will run a free equity estimate for your home.</strong>
             </p>
           </section>
 
@@ -122,8 +121,8 @@ export default function MoveUpSellerPage() {
                     Centennial Hills → Summerlin
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Upgrade from $450K starter to $650K+ in Downtown Summerlin
-                    area. Better schools, walkable amenities, Red Rock views.
+                    Centennial Hills median $470,000; Summerlin median $472,500
+                    (Nov 2026). Downtown Summerlin shopping, trails, Red Rock views.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-blue-600 flex-shrink-0 ml-4" />
@@ -140,9 +139,8 @@ export default function MoveUpSellerPage() {
                     Green Valley → MacDonald Ranch
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Move from established Green Valley ($520K) to luxury
-                    Henderson ($800K+). Larger lots, custom features, mountain
-                    views.
+                    Green Valley median $415,000 (Nov 2026). MacDonald Ranch
+                    offers larger lots, custom features and mountain views.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-green-600 flex-shrink-0 ml-4" />
@@ -159,14 +157,16 @@ export default function MoveUpSellerPage() {
                     Inspirada → Southern Highlands
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Graduate from master-planned ($525K) to golf community
-                    luxury ($750K+). Country club lifestyle, guard-gated
-                    options.
+                    Inspirada median $500,000 (Nov 2026); Southern Highlands
+                    average $1.07M over 12 months. Golf club, guard-gated options.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-purple-600 flex-shrink-0 ml-4" />
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Source: Rechat market data, all residential properties, for each area named. Medians are November 2026; the Southern Highlands average covers December 2025 – November 2026.
+            </p>
           </section>
 
           {/* How We Handle Both */}
@@ -396,7 +396,7 @@ export default function MoveUpSellerPage() {
               {[
                 {
                   q: "How much equity do I need to move up?",
-                  a: "Most move-up buyers have 20-40% equity in their current home. If you purchased between 2015-2021, Las Vegas appreciation means you likely have $100,000-$250,000+ in equity. Dr. Jan provides free equity analysis to show exactly what you have to work with.",
+                  a: "It depends on your payoff, your sale price and the loan for your next home. Dr. Jan provides a free equity analysis using recent sales near you to show exactly what you have to work with.",
                 },
                 {
                   q: "What if I can't find a new home before selling?",
@@ -404,15 +404,15 @@ export default function MoveUpSellerPage() {
                 },
                 {
                   q: "Should I upgrade or just get more space?",
-                  a: "It depends on your goals. Sometimes moving to a larger home in your current neighborhood is the best value. Other times, upgrading to a premium location provides better long-term appreciation. Dr. Jan analyzes both options to help you decide.",
+                  a: "It depends on your goals. Sometimes moving to a larger home in your current neighborhood is the best value. Other times, a different location fits your plans better. Dr. Jan analyzes both options to help you decide.",
                 },
                 {
-                  q: "How do schools factor into a move-up decision?",
-                  a: "Schools significantly impact both your quality of life and resale value. Moving to better school zones (like Summerlin's Palo Verde High School district or Henderson's Coronado) often justifies higher prices through appreciation and demand.",
+                  q: "How do I check school zoning for a new home?",
+                  a: "School assignments follow the home address. Check zoning with the Clark County School District (CCSD) for any home you are considering, since boundaries can change.",
                 },
                 {
                   q: "What are the tax implications of selling and buying?",
-                  a: "If you've lived in your home 2+ years, up to $250,000 ($500,000 for couples) in gains are tax-free. For larger gains, consult a tax advisor. Dr. Jan can refer you to trusted CPAs who specialize in real estate transactions.",
+                  a: "If you've owned and lived in your home 2 of the last 5 years, up to $250,000 ($500,000 married filing jointly) in gains may be tax-free under IRS rules. For larger gains, consult a tax advisor. Dr. Jan can refer you to trusted CPAs who specialize in real estate transactions.",
                 },
               ].map((faq, index) => (
                 <div
@@ -454,7 +454,7 @@ export default function MoveUpSellerPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

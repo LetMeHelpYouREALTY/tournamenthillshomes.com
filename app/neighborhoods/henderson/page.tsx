@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/neighborhoods/henderson' },
   title: "Berkshire Hathaway HomeServices Henderson | Nevada Real Estate",
   description:
-    "Find Henderson homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's master-planned communities. Median price $485K. Call (702) 500-1955.",
+    "Find Henderson homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy covers Henderson's master-planned communities. November 2026 median sale price $472,375 (Rechat). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Henderson",
     "Henderson homes for sale",
@@ -23,7 +23,7 @@ const neighborhoodSchema = {
   "@type": "Place",
   name: "Henderson, Nevada",
   description:
-    "Nevada's second-largest city known for parks, schools, and master-planned communities",
+    "Nevada's second-largest city, with master-planned communities, city parks and Lake Las Vegas",
   geo: {
     "@type": "GeoCoordinates",
     latitude: "36.0395",
@@ -40,23 +40,23 @@ const faqSchema = {
       name: "What is the current median home price in Henderson?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Henderson's median home price is $485,000, up 5.1% from last year. Prices range from $350,000 for condos to over $2 million in luxury communities like MacDonald Highlands.",
+        text: "In November 2026 the median sale price in Henderson was $472,375, down 6.5% from a year earlier, with 238 homes sold and 2,089 listed for sale (Rechat market data, area \"Henderson\").",
       },
     },
     {
       "@type": "Question",
-      name: "How safe is Henderson compared to Las Vegas?",
+      name: "Where can I see crime data for a Henderson neighborhood?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Henderson Police publish a 90-day crime map online, and the city appears in national 'Best Places to Live' lists. Dr. Jan can point you to the data for any neighborhood.",
+        text: "Crime data is public; see the Henderson Police Department's online crime map for any address.",
       },
     },
     {
       "@type": "Question",
-      name: "What are the best neighborhoods in Henderson?",
+      name: "What neighborhoods are in Henderson?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Henderson's top neighborhoods include Green Valley (mature landscaping), Inspirada (resort-style amenities), MacDonald Highlands (luxury), Anthem (parks and community centers), and Lake Las Vegas (waterfront living). Each offers distinct lifestyle options.",
+        text: "Henderson's neighborhoods include Green Valley (mature landscaping), Inspirada (resort-style amenities), MacDonald Highlands (luxury), Anthem (parks and community centers), and Lake Las Vegas (waterfront living). Each offers distinct lifestyle options.",
       },
     },
     {
@@ -117,64 +117,64 @@ export default function HendersonPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Henderson Real Estate Market | January 2026
+              Henderson Real Estate Market | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $485,000
+                  $472,375
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  24 Days
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  37 Days
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">1,280</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  2,089
+                </div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.1%
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  -6.5%
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Change in a Year</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Source: Rechat market data, area “Henderson”, all residential, November 2026.
+            </p>
           </section>
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Why Henderson Is Nevada's Best-Kept Secret
+                Henderson: Master-Planned Neighborhoods on the Valley&apos;s
+                Southeast Side
               </h2>
               <p>
-                <strong>Henderson</strong> has quietly become one of the most
-                desirable cities in the American Southwest. As Nevada's
-                second-largest city with over 320,000 residents, Henderson
-                offers the perfect balance of suburban tranquility and urban
-                convenience. <strong>Berkshire Hathaway HomeServices</strong>{" "}
-                has been helping families find their Henderson dream homes for
-                decades, and Dr. Jan Duffy brings unmatched expertise to every
-                transaction.
+                <strong>Henderson</strong> is Nevada&apos;s second-largest city,
+                on the southeast side of the Las Vegas Valley. It mixes older
+                master-planned areas such as Green Valley with newer ones such
+                as Inspirada, plus Lake Las Vegas on the water.{" "}
+                <strong>Berkshire Hathaway HomeServices</strong> agents work
+                across all of them.
               </p>
               <p>
-                What sets Henderson apart? Start with safety. Henderson
-                publishes its crime data online through Henderson Police,
-                with parks, trails, and nearby schools. The city's
-                nearby public schools, parks, and community-oriented
-                atmosphere create an environment where families thrive. Add in
-                the fact that Nevada has no state income tax, and you understand
-                why so many Californians are making Henderson their new home.
+                In November 2026, 238 Henderson homes sold at a median of
+                $472,375 (Rechat market data). Nevada has no state personal
+                income tax, which many buyers moving from California weigh.
+                Henderson Police publish crime data on a public online map, so
+                you can look up any address yourself.
               </p>
               <p>
                 The Henderson real estate market offers remarkable diversity.
-                From the established tree-lined streets of{" "}
+                From the mature tree-lined streets of{" "}
                 <strong>Green Valley</strong> to the resort-style amenities of{" "}
                 <strong>Inspirada</strong>, from the luxury estates of{" "}
                 <strong>MacDonald Highlands</strong> to the waterfront
@@ -201,41 +201,38 @@ export default function HendersonPage() {
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                    Henderson Police publish 90 days of crime data on an online map, and
-                    the city regularly appears in national livability lists. The
-                    Henderson Police Department's community policing approach
-                    and active neighborhood watch programs contribute to
-                    neighborhood watch programs that give residents peace of
-                    mind.
+                    Crime data is public. The Henderson Police Department
+                    publishes an online crime map, so you can look up the
+                    streets around any home you are considering.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
                     <h4 className="font-bold text-slate-900 text-lg">
-                      Family-First Community
+                      Parks, Recreation and Libraries
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                    Henderson is designed for families. The city operates over
-                    60 parks, multiple recreation centers, and hundreds of youth
-                    programs. The Henderson Libraries system is award-winning,
-                    and community events throughout the year—from the Henderson
-                    Farmers Market to the annual Heritage Parade—bring neighbors
-                    together.
+                    The City of Henderson runs parks, recreation centers and
+                    the Henderson Libraries system, and hosts community events
+                    such as the Henderson Farmers Market and the Heritage
+                    Parade. Check the city&apos;s park listings for the courts,
+                    pools and trails near a home.
                   </p>
                 </div>
               </div>
 
               {/* School Districts */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
-                Henderson School Districts
+                Schools in Henderson
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Henderson offers some of Nevada's nearby public schools through
-                  Clark County School District, plus excellent charter and
-                  private options:
+                  Henderson&apos;s public schools are part of the Clark County
+                  School District, and there are charter and private options
+                  too. Schools in the area include the ones below; zones
+                  change, so check any address with CCSD&apos;s zoning search.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -243,7 +240,7 @@ export default function HendersonPage() {
                       Elementary Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• John C. Vanderburg (9/10)</li>
+                      <li>• John C. Vanderburg</li>
                       <li>• Elise L. Wolff Elementary</li>
                       <li>• C.T. Sewell Elementary</li>
                       <li>• Pinecrest Academy (Charter)</li>
@@ -255,7 +252,7 @@ export default function HendersonPage() {
                       Middle & High Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Green Valley High School</li>
                       <li>• Foothill High School</li>
                       <li>• Bob Miller Middle School</li>
@@ -430,23 +427,20 @@ export default function HendersonPage() {
               </div>
 
               <p className="mt-8">
-                With <strong>1,280 active listings</strong> and homes averaging
-                just <strong>24 days on market</strong>, Henderson's real estate
-                market moves quickly. The median price of{" "}
-                <strong>$485,000</strong> offers excellent value compared to
-                similar communities in California, Arizona, or Colorado.
-                First-time buyers find attainable options starting in the
-                $350,000s, while luxury buyers can explore properties exceeding
-                $2 million in guard-gated communities.
+                In November 2026, Henderson had{" "}
+                <strong>2,089 homes for sale</strong> and 238 sales at a median
+                of <strong>$472,375</strong>, down 6.5% from a year earlier,
+                with a median of <strong>37 days on market</strong> (Rechat
+                market data). Homes range from condos to custom homes in
+                guard-gated communities such as MacDonald Highlands.
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for
                 your Henderson home search means working with agents who
                 understand the subtle differences between Henderson's many
-                communities. Dr. Jan Duffy can explain which neighborhoods have
-                the nearby public schools for your children's ages, which HOAs are
-                well-managed, and which areas offer the strongest investment
-                potential. That local knowledge, backed by the resources and
+                communities. Dr. Jan Duffy can explain how HOA dues and rules
+                differ, how to check a home&apos;s school zoning with CCSD, and
+                what recent sales show for each area. That local knowledge, backed by the resources and
                 reputation of Berkshire Hathaway, makes all the difference.
               </p>
             </div>
@@ -480,30 +474,28 @@ export default function HendersonPage() {
                   What is the current median home price in Henderson?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Henderson's median home price is $485,000,
-                  up 5.1% from last year. Prices range from $350,000 for condos
-                  to over $2 million in luxury communities like MacDonald
-                  Highlands.
+                  In November 2026 the median sale price in Henderson was
+                  $472,375, down 6.5% from a year earlier, with 238 homes sold
+                  and 2,089 listed for sale (Rechat market data, area
+                  &ldquo;Henderson&rdquo;).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  How safe is Henderson compared to Las Vegas?
+                  Where can I see crime data for a Henderson neighborhood?
                 </h3>
                 <p className="text-slate-600">
-                  Henderson Police publish crime data online, for one of America's largest
-                  cities. Henderson Police publish crime data online and
-                  frequently appears in national "Best Places to Live" rankings
-                  for its parks, trails, and public crime data.
+                  Crime data is public; see the Henderson Police
+                  Department&apos;s online crime map for any address.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What are the best neighborhoods in Henderson?
+                  What neighborhoods are in Henderson?
                 </h3>
                 <p className="text-slate-600">
-                  Henderson's top neighborhoods include Green Valley
-                  (established, mature landscaping), Inspirada (resort-style
+                  Henderson&apos;s neighborhoods include Green Valley
+                  (mature landscaping), Inspirada (resort-style
                   amenities), MacDonald Highlands (luxury), Anthem
                   (parks and community centers), and Lake Las Vegas (waterfront living).
                   Each offers distinct lifestyle options.
@@ -547,7 +539,7 @@ export default function HendersonPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

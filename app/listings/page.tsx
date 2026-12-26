@@ -58,48 +58,43 @@ const popularSearches = [
   {
     name: "Summerlin Homes",
     href: "/neighborhoods/summerlin",
-    count: "1,200+",
+    count: "417 for sale (Nov 2026)",
   },
   {
     name: "Henderson Properties",
     href: "/neighborhoods/henderson",
-    count: "980+",
+    count: "2,089 for sale (Nov 2026)",
   },
-  { name: "Green Valley", href: "/neighborhoods/green-valley", count: "450+" },
+  { name: "Green Valley", href: "/neighborhoods/green-valley", count: "171 for sale (Nov 2026)" },
   {
     name: "The Ridges Luxury",
     href: "/neighborhoods/the-ridges",
-    count: "85+",
+    count: "50 for sale (Nov 2026)",
   },
-  { name: "55+ Communities", href: "/55-plus-communities", count: "320+" },
-  { name: "New Construction", href: "/new-construction", count: "600+" },
+  { name: "55+ Communities", href: "/55-plus-communities", count: "Search current listings" },
+  { name: "New Construction", href: "/new-construction", count: "Search current listings" },
 ];
 
 const priceRanges = [
   {
     range: "Under $400K",
     description: "Starter homes, condos, townhomes",
-    count: "1,500+",
   },
   {
     range: "$400K - $600K",
-    description: "Family homes, older neighborhoods",
-    count: "2,100+",
+    description: "Three- and four-bedroom homes, older neighborhoods",
   },
   {
     range: "$600K - $1M",
     description: "Premium locations, larger homes",
-    count: "1,200+",
   },
   {
     range: "$1M - $2M",
     description: "Luxury homes, guard-gated communities",
-    count: "450+",
   },
   {
     range: "$2M+",
     description: "Ultra-luxury estates, custom builds",
-    count: "180+",
   },
 ];
 
@@ -107,43 +102,43 @@ const neighborhoods = [
   {
     name: "Summerlin",
     description:
-      "Master-planned community with Red Rock views, nearby public schools, and 150+ parks",
-    medianPrice: "$625,000",
-    daysOnMarket: 22,
+      "Master-planned community with Red Rock views, 300+ parks and 200+ miles of trails",
+    medianPrice: "$472,500",
+    daysOnMarket: 40,
   },
   {
     name: "Henderson",
     description:
       "Nevada's second-largest city with master-planned communities and public crime data",
-    medianPrice: "$485,000",
-    daysOnMarket: 24,
+    medianPrice: "$472,375",
+    daysOnMarket: 37,
   },
   {
     name: "Green Valley",
     description:
-      "Established Henderson community with mature landscaping and golf courses",
-    medianPrice: "$520,000",
-    daysOnMarket: 26,
+      "Henderson neighborhoods with mature landscaping and golf courses",
+    medianPrice: "$415,000",
+    daysOnMarket: 45,
   },
   {
     name: "Southern Highlands",
     description:
       "Guard-gated luxury community with championship golf and mountain views",
-    medianPrice: "$750,000",
-    daysOnMarket: 32,
+    medianPrice: "$637,500",
+    daysOnMarket: 33,
   },
   {
     name: "North Las Vegas",
-    description: "Affordable new construction and growing infrastructure",
-    medianPrice: "$385,000",
-    daysOnMarket: 18,
+    description: "Newer homes below the valley median and growing infrastructure",
+    medianPrice: "$408,000",
+    daysOnMarket: 35,
   },
   {
     name: "Skye Canyon",
     description:
       "Newer master-planned community with modern amenities and mountain access",
-    medianPrice: "$550,000",
-    daysOnMarket: 20,
+    medianPrice: "$549,000",
+    daysOnMarket: 41,
   },
 ];
 
@@ -206,8 +201,8 @@ export default function ListingsPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Las Vegas offers diverse neighborhoods for every lifestyle and
               budget. Whether you're seeking luxury estates in guard-gated
-              communities, family homes near nearby public schools, or affordable
-              new construction, our comprehensive search tools help you find
+              communities, a four-bedroom home near a park, or new
+              construction, our comprehensive search tools help you find
               exactly what you're looking for. Browse the most popular searches
               below or use the advanced filters to customize your home search
               experience.
@@ -224,7 +219,7 @@ export default function ListingsPage() {
                       {search.name}
                     </h3>
                     <span className="text-sm text-slate-500">
-                      {search.count} listings
+                      {search.count}
                     </span>
                   </div>
                   <ArrowRight className="h-5 w-5 text-slate-400 group-hover:text-blue-600" />
@@ -241,9 +236,10 @@ export default function ListingsPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               The Las Vegas real estate market offers exceptional value compared
               to California and other western states. With no state income tax
-              and housing prices 40-60% lower than coastal cities, your dollar
-              stretches further in Southern Nevada. Here's what you can expect
-              at different price points in the current January 2026 market.
+              and a valley single-family median of $476,000 in November 2026
+              (Las Vegas REALTORS®), your dollar often stretches further in
+              Southern Nevada. Here&apos;s what you can expect at different
+              price points.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, index) => (
@@ -262,9 +258,6 @@ export default function ListingsPage() {
                       </p>
                     </div>
                   </div>
-                  <span className="text-blue-600 font-semibold">
-                    {price.count} homes
-                  </span>
                 </div>
               ))}
             </div>
@@ -282,8 +275,9 @@ export default function ListingsPage() {
               crucial to finding a home that fits your needs. As a Berkshire
               Hathaway HomeServices agent serving Las Vegas since 2008, Dr. Jan
               Duffy provides expert guidance on which neighborhoods match your
-              priorities—whether that's schools, commute times, amenities, or
-              investment potential.
+              priorities—whether that's square footage, commute times,
+              amenities, or HOA dues. Medians and days on market below are
+              Rechat market data for November 2026, for each area as named.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {neighborhoods.map((neighborhood) => (
@@ -388,35 +382,28 @@ export default function ListingsPage() {
               Las Vegas Real Estate Market Statistics
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas housing market remains strong heading into 2026,
-              with steady appreciation and healthy inventory levels.
-              Understanding current market conditions helps buyers make informed
-              decisions about timing, pricing, and negotiation strategies.
-              Here's a snapshot of the current market as of January 2026.
+              Understanding current market conditions helps buyers make
+              informed decisions about timing, pricing, and negotiation
+              strategies. Las Vegas Valley, November 2026 · Source: Las Vegas
+              REALTORS®.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">
-                  $450K
+              {[
+                { value: "$476,000", label: "Single-family median" },
+                { value: "7,753", label: "Homes for sale without offers" },
+                { value: "~7 months", label: "Supply of homes" },
+                { value: "-2.7%", label: "Median change in a year" },
+              ].map(({ value, label }) => (
+                <div
+                  key={label}
+                  className="bg-blue-50 rounded-lg p-6 text-center"
+                >
+                  <div className="text-3xl font-bold text-blue-600 mb-1">
+                    {value}
+                  </div>
+                  <div className="text-sm text-slate-600">{label}</div>
                 </div>
-                <div className="text-sm text-slate-600">Median Home Price</div>
-              </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">28</div>
-                <div className="text-sm text-slate-600">Avg Days on Market</div>
-              </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">
-                  4,850
-                </div>
-                <div className="text-sm text-slate-600">Active Listings</div>
-              </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">
-                  +4.2%
-                </div>
-                <div className="text-sm text-slate-600">Year-Over-Year</div>
-              </div>
+              ))}
             </div>
           </section>
 
@@ -563,10 +550,10 @@ export default function ListingsPage() {
                   Are Las Vegas HOA fees expensive?
                 </h3>
                 <p className="text-slate-600">
-                  HOA fees in Las Vegas range from $25/month for basic community
-                  maintenance to $400+/month for guard-gated luxury communities
-                  with extensive amenities. Most standard neighborhoods fall
-                  between $50-$150/month. Dr. Jan always reviews HOA documents
+                  HOA dues vary widely by community. For example, the Summerlin
+                  North Community Association budgeted $74 a month per home for
+                  2026, and guard-gated sub-associations such as Tournament
+                  Hills charge their own dues on top. Dr. Jan always reviews HOA documents
                   to ensure you understand what's included and any special
                   assessments.
                 </p>
@@ -608,7 +595,7 @@ export default function ListingsPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

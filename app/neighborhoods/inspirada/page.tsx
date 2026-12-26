@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/neighborhoods/inspirada' },
   title: "Berkshire Hathaway HomeServices Inspirada | Henderson Resort Living",
   description:
-    "Find Inspirada homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's resort-style community. Median price $525K. Call (702) 500-1955.",
+    "Find Inspirada homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy covers this Henderson master-planned community. November 2026 median sale price $500,000 (Rechat). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Inspirada",
     "Inspirada homes for sale",
@@ -33,7 +33,7 @@ const faqSchema = {
       name: "What is the current median home price in Inspirada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Inspirada's median home price is $525,000, up 5.0% year-over-year. New construction ranges from $450,000 to $750,000, while resales offer additional options with established landscaping.",
+        text: "In November 2026 the median sale price in Inspirada was $500,000, down 14.8% from a year earlier, with 17 homes sold and 133 listed for sale (Rechat market data, area \"Inspirada\"). Ask builders for current new-home prices.",
       },
     },
     {
@@ -46,18 +46,18 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "How are the schools in Inspirada?",
+      name: "Which schools serve Inspirada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Inspirada is served by Henderson public schools including newer facilities built for the growing community. Check CCSD and state school data for current ratings.",
+        text: "Inspirada is in the Clark County School District. Zones change, so check any address with CCSD's zoning search.",
       },
     },
     {
       "@type": "Question",
-      name: "Is Inspirada a good investment?",
+      name: "How have Inspirada prices changed?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Inspirada has shown strong appreciation as one of Las Vegas's top-selling master-planned communities. The combination of resort amenities, Henderson location, and continued development suggests ongoing demand and value growth.",
+        text: "The November 2026 median sale price was $500,000, down 14.8% from November 2025, on 17 sales (Rechat market data). With so few sales a month, medians swing; Dr. Jan Duffy can pull recent sales for a specific neighborhood.",
       },
     },
   ],
@@ -106,48 +106,49 @@ export default function InspiradaPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Inspirada Real Estate Market | January 2026
+              Inspirada Real Estate Market | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $525,000
+                  $500,000
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  23 Days
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  40 Days
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">98</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  133
+                </div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.0%
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  -14.8%
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Change in a Year</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Source: Rechat market data, area “Inspirada”, all residential, November 2026.
+            </p>
           </section>
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Inspirada: Henderson's Award-Winning Resort-Style Community
+                Inspirada: Henderson Master Plan With Resort-Style Pools
               </h2>
               <p>
-                <strong>Inspirada</strong> redefines what a master-planned
-                community can be. This 2,000-acre development in Henderson
-                consistently ranks among the nation's top-selling communities,
-                and for good reason: Inspirada delivers resort-style amenities
-                that make every day feel like a vacation.{" "}
+                <strong>Inspirada</strong> is a master-planned community in
+                Henderson built around community pools, trails and
+                neighborhood parks, with homes from several builders.{" "}
                 <strong>Berkshire Hathaway HomeServices</strong>
                 is proud to represent buyers and sellers in this exceptional
                 community.
@@ -190,7 +191,7 @@ export default function InspiradaPage() {
                   </div>
                   <p className="text-slate-600">
                     Inspirada's pools aren't typical community pools—they're
-                    resort experiences. Water slides, splash pads for kids, lap
+                    resort experiences. Water slides, splash pads, lap
                     lanes for exercise, and shaded cabanas for relaxation create
                     a vacation atmosphere steps from your front door. The HOA
                     maintains these facilities to exceptional standards
@@ -217,12 +218,13 @@ export default function InspiradaPage() {
 
               {/* Schools */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
-                Inspirada School Districts
+                Schools Near Inspirada
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Inspirada is served by excellent Henderson schools, with newer
-                  facilities built to serve the growing community:
+                  Inspirada is in the Clark County School District. Schools in
+                  and near the area include the ones below; zones change, so
+                  check any address with CCSD&apos;s zoning search.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -241,7 +243,7 @@ export default function InspiradaPage() {
                       Middle & High Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Foothill High School</li>
                       <li>• Del Webb Middle School</li>
                       <li>• Mannion Middle School</li>
@@ -330,7 +332,7 @@ export default function InspiradaPage() {
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>• Resort-style pool with cabanas</li>
                     <li>• Water slides and splash features</li>
-                    <li>• Zero-entry family pool</li>
+                    <li>• Zero-entry pool</li>
                     <li>• Lap lanes for fitness swimming</li>
                     <li>• Poolside WiFi and refreshments</li>
                     <li>• Extended summer hours</li>
@@ -359,52 +361,50 @@ export default function InspiradaPage() {
                 <div className="grid md:grid-cols-2 gap-4">
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>
-                      <strong>Toll Brothers:</strong> Premium homes $600K-$750K.
+                      <strong>Toll Brothers:</strong> Single-family homes.
                       Known for quality and upgrades.
                     </li>
                     <li>
-                      <strong>Beazer Homes:</strong> Mid-range to premium
-                      $500K-$650K. Energy-efficient designs.
+                      <strong>Beazer Homes:</strong> Single-family homes.
+                      Energy-efficient designs.
                     </li>
                     <li>
-                      <strong>Lennar:</strong> Entry to mid-range $450K-$580K.
+                      <strong>Lennar:</strong> Single-family homes.
                       "Everything's Included" packages.
                     </li>
                   </ul>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>
-                      <strong>Woodside Homes:</strong> Mid-range $480K-$620K.
+                      <strong>Woodside Homes:</strong> Single-family homes.
                       Strong value proposition.
                     </li>
                     <li>
-                      <strong>Richmond American:</strong> Entry to mid-range
-                      $450K-$550K. Personalization options.
+                      <strong>Richmond American:</strong> Single-family homes.
+                      Personalization options.
                     </li>
                     <li>
-                      <strong>Century Communities:</strong> Affordable entry
-                      $420K-$500K. Modern designs.
+                      <strong>Century Communities:</strong> Single-family homes.
+                      Modern designs.
                     </li>
                   </ul>
                 </div>
               </div>
 
               <p className="mt-8">
-                The current Inspirada market shows{" "}
-                <strong>98 active listings</strong> with homes averaging{" "}
-                <strong>23 days on market</strong>—reflecting strong demand for
-                this sought-after community. The median price of{" "}
-                <strong>$525,000</strong> represents solid 5.0% year-over-year
-                appreciation. New construction from builders like Toll Brothers,
-                Lennar, and Beazer ranges from $450,000 to $750,000, while
-                resales with established yards and upgraded features offer
-                compelling alternatives.
+                In November 2026, Inspirada had{" "}
+                <strong>133 homes for sale</strong> and 17 sales at a median
+                of <strong>$500,000</strong>, down 14.8% from a year earlier,
+                with a median of <strong>40 days on market</strong> (Rechat
+                market data). Builders set their own prices and offers, so ask
+                each one for current prices in writing; resales with mature
+                yards are another option.
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for
                 your Inspirada purchase means working with agents who understand
                 the community's various neighborhoods, which builders offer the
                 best quality, and which lots provide the best value. Dr. Jan
-                Duffy has helped dozens of families find their Inspirada homes,
+                Duffy has helped many buyers find their Inspirada homes,
                 and that experience translates into better outcomes for buyers
                 navigating this popular community.
               </p>
@@ -441,10 +441,11 @@ export default function InspiradaPage() {
                   What is the current median home price in Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Inspirada's median home price is $525,000,
-                  up 5.0% year-over-year. New construction ranges from $450,000
-                  to $750,000, while resales offer additional options with
-                  established landscaping.
+                  In November 2026 the median sale price in Inspirada was
+                  $500,000, down 14.8% from a year earlier, with 17 homes sold
+                  and 133 listed for sale (Rechat market data, area
+                  &ldquo;Inspirada&rdquo;). Ask builders for current new-home
+                  prices.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -460,24 +461,22 @@ export default function InspiradaPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  How are the schools in Inspirada?
+                  Which schools serve Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  Inspirada is served by highly-rated Henderson schools
-                  including newer facilities built specifically for the growing
-                  community. The area attracts families specifically for its
-                  educational options and parks.
+                  Inspirada is in the Clark County School District. Zones
+                  change, so check any address with CCSD&apos;s zoning search.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Is Inspirada a good investment?
+                  How have Inspirada prices changed?
                 </h3>
                 <p className="text-slate-600">
-                  Inspirada has shown strong appreciation as one of Las Vegas's
-                  top-selling master-planned communities. The combination of
-                  resort amenities, Henderson location, and continued
-                  development suggests ongoing demand and value growth.
+                  The November 2026 median sale price was $500,000, down 14.8%
+                  from November 2025, on 17 sales (Rechat market data). With
+                  so few sales a month, medians swing; Dr. Jan Duffy can pull
+                  recent sales for a specific neighborhood.
                 </p>
               </div>
             </div>
@@ -506,7 +505,7 @@ export default function InspiradaPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

@@ -6,7 +6,7 @@ export const DEFAULT_OG_IMAGE = {
   url: "/Image/hero_bg_1.jpg",
   width: 1200,
   height: 630,
-  alt: "Tournament Hills homes for sale in Summerlin West, Las Vegas",
+  alt: "Tournament Hills homes for sale in Summerlin, Las Vegas",
 };
 
 export const defaultOpenGraph: NonNullable<Metadata["openGraph"]> = {

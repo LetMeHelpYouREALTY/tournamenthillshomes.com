@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/55-plus-communities/del-webb-lake-las-vegas' },
   title: "Del Webb at Lake Las Vegas Homes | Berkshire Hathaway HomeServices",
   description:
-    "Lakefront 55+ living at Del Webb Lake Las Vegas. Homes from $400K-$900K. Resort amenities, stunning lake and mountain views. Dr. Jan Duffy. Call (702) 500-1955.",
+    "Lakefront 55+ living at Del Webb Lake Las Vegas. Resort amenities, stunning lake and mountain views. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "Del Webb Lake Las Vegas",
     "Lake Las Vegas 55 plus",
@@ -70,15 +70,15 @@ export default function DelWebbLakeLasVegasPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $400K-$900K
+                  Ask Us
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">Recent Sales</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $200-$280
+                  Henderson
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-slate-300 text-sm">Location</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">1,800+</div>
@@ -320,7 +320,7 @@ export default function DelWebbLakeLasVegasPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

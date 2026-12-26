@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Bed, Bath, Square, MapPin, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 
 export const metadata: Metadata = {
   title: "Property Details | Las Vegas & Henderson Real Estate",
@@ -12,22 +13,24 @@ export const metadata: Metadata = {
     "View detailed information about this property listing in Las Vegas or Henderson, NV.",
 };
 
-// This would typically fetch from RealScout API
-async function getProperty(id: string) {
-  // Placeholder - replace with RealScout API call
-  return {
-    id,
-    name: "Modern Luxury Home",
-    location: "Summerlin, Las Vegas, NV",
-    price: "$850,000",
-    image: "/Image/hero_bg_1.jpg",
-    bedrooms: 4,
-    bathrooms: 3,
-    squareFeet: 3200,
-    yearBuilt: 2018,
-    description:
-      "Stunning modern home in desirable Summerlin community. Features open floor plan, updated kitchen, and beautiful backyard. Close to schools, shopping, and entertainment.",
-  };
+type Property = {
+  id: string;
+  name: string;
+  location: string;
+  price: string;
+  image: string;
+  bedrooms: number;
+  bathrooms: number;
+  squareFeet: number;
+  yearBuilt: number;
+  description: string;
+};
+
+// No listing feed is connected to this route yet. It returns null so that a
+// made-up sample listing is never shown; the page answers 404 instead.
+async function getProperty(id: string): Promise<Property | null> {
+  void id;
+  return null;
 }
 
 type PropertyPageProps = {
@@ -37,6 +40,7 @@ type PropertyPageProps = {
 export default async function PropertyPage({ params }: PropertyPageProps) {
   const { id } = await params;
   const property = await getProperty(id);
+  if (!property) notFound();
 
   return (
     <>

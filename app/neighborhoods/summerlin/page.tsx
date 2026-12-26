@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   title:
     "Berkshire Hathaway HomeServices Summerlin | Las Vegas Luxury Real Estate",
   description:
-    "Find Summerlin homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy offers expert guidance in Las Vegas's premier master-planned community. Median price $625K. Call (702) 500-1955.",
+    "Find Summerlin homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy offers guidance across Summerlin's 22,500-acre master plan. November 2026 median sale price $472,500 (Rechat). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Summerlin",
     "Summerlin homes for sale",
@@ -37,18 +37,18 @@ const summerlinFaqs = [
   {
     question: "What is the current median home price in Summerlin?",
     answer:
-      "As of January 2026, the median home price in Summerlin is $625,000, representing a 6.8% increase year-over-year. Luxury homes in The Ridges and other guard-gated communities can exceed $2 million.",
+      "In November 2026 the median sale price for the Rechat area \"Summerlin\" was $472,500, down 10.1% from a year earlier, with 61 homes sold and 417 listed for sale (Rechat market data). Guard-gated areas run far higher: The Ridges averaged about $3.34 million over the 12 months to November 2026, and Tournament Hills about $4.01 million.",
   },
   {
     question: "How long do homes stay on the market in Summerlin?",
     answer:
-      "Summerlin homes currently average 22 days on market, faster than the Las Vegas Valley average of 28 days. Well-priced homes in desirable villages often receive multiple offers within the first week.",
+      "Homes that sold in November 2026 had a median of 40 days on market (Rechat market data, area \"Summerlin\"). Across the valley, 69.2% of single-family homes sold that month sold within 60 days (Las Vegas REALTORS®).",
   },
   {
     question:
       "What makes Summerlin different from other Las Vegas communities?",
     answer:
-      "Summerlin offers 150+ parks, 150+ miles of trails, nearby public schools, and stunning Red Rock Canyon views. The Howard Hughes Corporation has developed Summerlin with careful planning since 1990, creating distinct villages each with unique character.",
+      "Summerlin covers about 22,500 acres with 300+ parks, 200+ miles of trails and 10 golf courses, and about 132,000 residents. Howard Hughes has built it since 1990 in villages, each with its own parks and shopping, next to the nearly 200,000-acre Red Rock Canyon National Conservation Area (summerlin.com; Howard Hughes 2025 annual report).",
   },
   {
     question:
@@ -64,7 +64,7 @@ const pageSchemas = combineSchemas(
     name: "Summerlin",
     slug: "summerlin",
     description:
-      "Premier master-planned community in Las Vegas featuring Red Rock Canyon views, 150+ parks, nearby public schools, and luxury homes from $400K to $10M+.",
+      "22,500-acre master-planned community on the west side of Las Vegas, next to Red Rock Canyon National Conservation Area, with 300+ parks and 200+ miles of trails.",
     latitude: 36.1672,
     longitude: -115.331,
     containedIn: "Las Vegas",
@@ -113,34 +113,37 @@ export default function SummerlinPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Summerlin Real Estate Market | January 2026
+              Summerlin Real Estate Market | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $625,000
+                  $472,500
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  22 Days
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  40 Days
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">342</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  417
+                </div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +6.8%
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  -10.1%
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Change in a Year</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Source: Rechat market data, area “Summerlin”, all residential, November 2026. Guard-gated areas such as The Ridges and Tournament Hills sell far higher.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -150,22 +153,22 @@ export default function SummerlinPage() {
                 Why Summerlin Is Las Vegas's Most Sought-After Community
               </h2>
               <p>
-                When homebuyers search for the best neighborhoods in Las Vegas,{" "}
-                <strong>Summerlin</strong> consistently ranks at the top. As a{" "}
+                <strong>Summerlin</strong> is the master-planned community on
+                the west side of Las Vegas, about 22,500 acres with roughly
+                132,000 residents. As a{" "}
                 <strong>Berkshire Hathaway HomeServices</strong> agent
-                specializing in Summerlin real estate, Dr. Jan Duffy has helped
-                hundreds of families find their perfect home in this
-                award-winning master-planned community.
+                specializing in Summerlin real estate, Dr. Jan Duffy helps
+                buyers and sellers in every village.
               </p>
               <p>
                 Developed by The Howard Hughes Corporation since 1990, Summerlin
                 spans 22,500 acres along the western rim of the Las Vegas
                 Valley. The community offers an unparalleled lifestyle with Red
                 Rock Canyon as its backdrop—providing hiking, biking, and
-                outdoor recreation just minutes from your front door. With over
-                150 parks, 150 miles of trails, and nine golf courses, Summerlin
-                residents enjoy an active, healthy lifestyle that's hard to find
-                elsewhere in the desert Southwest.
+                outdoor recreation just minutes from your front door. Summerlin
+                lists 300+ parks, 200+ miles of trails and 10 golf courses, and
+                Downtown Summerlin covers about 400 acres (summerlin.com;
+                Howard Hughes 2025 annual report).
               </p>
               <p>
                 <strong>
@@ -193,9 +196,9 @@ export default function SummerlinPage() {
                   </div>
                   <p className="text-slate-600">
                     Summerlin's western location provides unmatched access to
-                    Red Rock Canyon National Conservation Area. Residents enjoy
-                    world-class hiking, rock climbing, and scenic drives within
-                    a 10-minute drive. The community's trail system connects
+                    Red Rock Canyon National Conservation Area, nearly 200,000
+                    acres with a 13-mile scenic drive, hiking and rock
+                    climbing. The community's trail system connects
                     directly to Red Rock, making outdoor adventures a daily
                     possibility.
                   </p>
@@ -204,29 +207,29 @@ export default function SummerlinPage() {
                   <div className="flex items-center mb-4">
                     <GraduationCap className="h-8 w-8 text-blue-600 mr-3" />
                     <h4 className="font-bold text-slate-900 text-lg">
-                      Nearby Public Schools
+                      Public and Private Schools
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                    Summerlin is home to some of Nevada's highest-performing
-                    schools. The community includes multiple Blue Ribbon
-                    schools, advanced STEM programs, and excellent private
-                    school options like The Meadows School and Bishop Gorman
-                    High School. Families consistently choose Summerlin for its
-                    exceptional educational opportunities.
+                    Summerlin&apos;s public schools are part of the Clark
+                    County School District, and private schools in the area
+                    include The Meadows School and Bishop Gorman High School.
+                    Zones change, so check any address with CCSD&apos;s zoning
+                    search.
                   </p>
                 </div>
               </div>
 
               {/* School Districts */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
-                Summerlin School Districts
+                Schools in Summerlin
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Summerlin is served by the Clark County School District with
-                  some of Nevada's highest-rated public schools, plus excellent
-                  private options:
+                  Summerlin is in the Clark County School District, with private
+                  options too. Schools in the area include the ones below;
+                  zones change, so check any address with CCSD&apos;s zoning
+                  search.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -234,7 +237,7 @@ export default function SummerlinPage() {
                       Elementary Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Sig Rogich Middle School (9/10)</li>
+                      <li>• Sig Rogich Middle School</li>
                       <li>• William R. Lummis Elementary</li>
                       <li>• Marion Earl Elementary</li>
                       <li>• Helen Smith Elementary</li>
@@ -246,7 +249,7 @@ export default function SummerlinPage() {
                       Middle & High Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Palo Verde High School (8/10)</li>
+                      <li>• Palo Verde High School</li>
                       <li>• West Career & Technical Academy</li>
                       <li>• Del E. Webb Middle School</li>
                       <li>• Sig Rogich Middle School</li>
@@ -386,14 +389,12 @@ export default function SummerlinPage() {
               </div>
 
               <p className="mt-8">
-                The current Summerlin real estate market shows strong demand
-                with <strong>342 active listings</strong> and an average of just{" "}
-                <strong>22 days on market</strong>. The median home price of{" "}
-                <strong>$625,000</strong> represents solid appreciation while
-                still offering value compared to similar communities in
-                California. Buyers relocating from the West Coast find that
-                Summerlin delivers a comparable lifestyle at a fraction of the
-                cost—with no state income tax.
+                In November 2026 the Rechat area &ldquo;Summerlin&rdquo; had{" "}
+                <strong>417 homes for sale</strong> and 61 sales at a median of{" "}
+                <strong>$472,500</strong>, down 10.1% from a year earlier, with
+                a median of <strong>40 days on market</strong> (Rechat market
+                data). Nevada has no state personal income tax, which many
+                buyers moving from the West Coast weigh.
               </p>
               <p>
                 Working with a <strong>Berkshire Hathaway HomeServices</strong>{" "}
@@ -435,10 +436,12 @@ export default function SummerlinPage() {
                   What is the current median home price in Summerlin?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, the median home price in Summerlin is
-                  $625,000, representing a 6.8% increase year-over-year. Luxury
-                  homes in The Ridges and other guard-gated communities can
-                  exceed $2 million.
+                  In November 2026 the median sale price for the Rechat area
+                  &ldquo;Summerlin&rdquo; was $472,500, down 10.1% from a year
+                  earlier, with 61 homes sold and 417 listed for sale. Guard-gated
+                  areas run far higher: The Ridges averaged about $3.34 million
+                  and Tournament Hills about $4.01 million over the 12 months to
+                  November 2026 (Rechat market data).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -446,10 +449,10 @@ export default function SummerlinPage() {
                   How long do homes stay on the market in Summerlin?
                 </h3>
                 <p className="text-slate-600">
-                  Summerlin homes currently average 22 days on market, faster
-                  than the Las Vegas Valley average of 28 days. Well-priced
-                  homes in desirable villages often receive multiple offers
-                  within the first week.
+                  Homes that sold in November 2026 had a median of 40 days on
+                  market (Rechat market data, area &ldquo;Summerlin&rdquo;).
+                  Across the valley, 69.2% of single-family homes sold that
+                  month sold within 60 days (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -458,11 +461,12 @@ export default function SummerlinPage() {
                   communities?
                 </h3>
                 <p className="text-slate-600">
-                  Summerlin offers 150+ parks, 150+ miles of trails, top-rated
-                  schools, and stunning Red Rock Canyon views. The Howard Hughes
-                  Corporation has developed Summerlin with careful planning
-                  since 1990, creating distinct villages each with unique
-                  character.
+                  Summerlin covers about 22,500 acres with 300+ parks, 200+
+                  miles of trails and 10 golf courses, and about 132,000
+                  residents. Howard Hughes has built it since 1990 in villages,
+                  each with its own parks and shopping, next to Red Rock Canyon
+                  National Conservation Area (summerlin.com; Howard Hughes 2025
+                  annual report).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -504,7 +508,7 @@ export default function SummerlinPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

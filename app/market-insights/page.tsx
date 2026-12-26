@@ -18,12 +18,12 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: '/market-insights' },
   title:
-    "Las Vegas Real Estate Market Insights 2026 | Berkshire Hathaway HomeServices",
+    "Las Vegas Market Insights, December 2026 | Berkshire Hathaway HomeServices",
   description:
-    "Technology trends, economic forecasts, and market analysis shaping Las Vegas real estate in 2026. AI, data centers, California migration, and what it means for buyers and sellers. Call (702) 500-1955.",
+    "What is shaping Las Vegas real estate: valley supply and prices for November 2026 (Las Vegas REALTORS®), area sales (Rechat market data), mortgage rates and the wider economy. Call (702) 500-1955.",
   keywords: [
     "Las Vegas real estate trends 2026",
-    "Las Vegas market forecast",
+    "Las Vegas housing supply",
     "Nevada economic outlook",
     "California to Las Vegas migration",
     "Las Vegas tech hub",
@@ -40,7 +40,7 @@ const reportSchema = {
     name: "Dr. Jan Duffy",
     worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
   },
-  datePublished: "2026-01-23",
+  datePublished: "2026-12-26",
   about: {
     "@type": "Place",
     name: "Las Vegas, Nevada",
@@ -72,53 +72,41 @@ export default function MarketInsightsPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-purple-100 text-purple-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <TrendingUp className="h-4 w-4 mr-2" />
-              2026 Economic & Real Estate Analysis
+              Updated December 26, 2026
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Las Vegas Market Insights
             </h1>
             <p className="text-xl text-slate-600">
-              Technology trends, economic forces, and market dynamics shaping
-              Las Vegas real estate in 2026 and beyond.
+              The economic forces behind Las Vegas real estate, with the
+              latest sourced numbers for the valley and nearby areas.
             </p>
           </div>
 
           {/* Key Drivers */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold mb-8 text-center">
-              5 Forces Driving Las Vegas Real Estate in 2026
+            <h2 className="text-3xl font-bold mb-2 text-center">
+              The Numbers Behind the Market
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®;
+              mortgage rate: Freddie Mac, week of December 24, 2026
+            </p>
             <div className="grid md:grid-cols-5 gap-4">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-amber-400 mb-2">
-                  37%
+              {[
+                { value: "$476,000", label: "Single-family median, down 2.7%" },
+                { value: "~7 months", label: "Supply (5 a year ago)" },
+                { value: "7,753", label: "Homes listed without offers" },
+                { value: "26.7%", label: "Sales paid in cash" },
+                { value: "7.21%", label: "30-year fixed rate average" },
+              ].map(({ value, label }) => (
+                <div key={label} className="text-center">
+                  <div className="text-3xl font-bold text-blue-400 mb-2">
+                    {value}
+                  </div>
+                  <div className="text-slate-300 text-sm">{label}</div>
                 </div>
-                <div className="text-slate-300 text-sm">
-                  California Migration
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-2">0%</div>
-                <div className="text-slate-300 text-sm">State Income Tax</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-2">
-                  $1B+
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Data Center Investment
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-purple-400 mb-2">
-                  2.8%
-                </div>
-                <div className="text-slate-300 text-sm">Job Growth Rate</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-red-400 mb-2">45M</div>
-                <div className="text-slate-300 text-sm">Annual Visitors</div>
-              </div>
+              ))}
             </div>
           </section>
 
@@ -156,8 +144,9 @@ export default function MarketInsightsPage() {
                   <li className="flex items-start">
                     <CheckCircle className="h-5 w-5 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <span className="text-slate-700">
-                      <strong>Henderson appreciation:</strong> Tech jobs driving
-                      Henderson home values up 5.1% YoY—outpacing valley average
+                      <strong>Henderson prices:</strong> The November 2026
+                      median was $472,375, down 6.5% from a year earlier, with
+                      238 sales (Rechat market data)
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -190,23 +179,11 @@ export default function MarketInsightsPage() {
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <p className="text-blue-100 mb-6">
-                  California remains the #1 source of Las Vegas home buyers.
-                  Understanding this migration pattern is essential for both
+                  California is a common starting point for Las Vegas home
+                  buyers. Understanding why people make the move helps both
                   buyers and sellers.
                 </p>
                 <div className="space-y-4">
-                  <div className="bg-white/10 rounded-lg p-4">
-                    <div className="text-2xl font-bold">37%</div>
-                    <div className="text-blue-200 text-sm">
-                      of all Las Vegas buyers from CA
-                    </div>
-                  </div>
-                  <div className="bg-white/10 rounded-lg p-4">
-                    <div className="text-2xl font-bold">$250K+</div>
-                    <div className="text-blue-200 text-sm">
-                      Avg. equity CA buyers bring
-                    </div>
-                  </div>
                   <div className="bg-white/10 rounded-lg p-4">
                     <div className="text-2xl font-bold">Bay Area & LA</div>
                     <div className="text-blue-200 text-sm">
@@ -223,22 +200,23 @@ export default function MarketInsightsPage() {
                   <li className="flex items-start">
                     <span className="text-amber-400 mr-2">1.</span>
                     <span>
-                      <strong>Tax savings:</strong> 9.3%-13.3% state income tax
-                      eliminated
+                      <strong>Taxes:</strong> Nevada has no state personal
+                      income tax
                     </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-amber-400 mr-2">2.</span>
                     <span>
-                      <strong>Housing costs:</strong> 40-60% less than
-                      comparable CA markets
+                      <strong>Housing costs:</strong> the valley&apos;s
+                      single-family median was $476,000 in November 2026 (Las
+                      Vegas REALTORS®)
                     </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-amber-400 mr-2">3.</span>
                     <span>
-                      <strong>Proximity:</strong> 4-hour drive, 1-hour flight to
-                      most of CA
+                      <strong>Proximity:</strong> a drive or short flight from
+                      Southern California
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -318,77 +296,34 @@ export default function MarketInsightsPage() {
             </div>
           </section>
 
-          {/* Neighborhood Forecasts */}
+          {/* Neighborhood figures */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <div className="flex items-center mb-6">
+            <div className="flex items-center mb-2">
               <BarChart3 className="h-8 w-8 text-blue-600 mr-3" />
               <h2 className="text-3xl font-bold text-slate-900">
-                2026 Neighborhood Outlook
+                Nearby Areas, November 2026
               </h2>
             </div>
+            <p className="text-slate-500 text-sm mb-6">
+              Source: Rechat market data, all residential, November 2026 (12
+              months for Tournament Hills). We do not publish price forecasts.
+            </p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-center justify-between mb-4">
-                  <h3 className="font-bold text-slate-900">Henderson</h3>
-                  <span className="bg-green-100 text-green-700 px-2 py-1 rounded text-xs font-semibold">
-                    Strong Buy
-                  </span>
-                </div>
-                <p className="text-slate-600 text-sm mb-3">
-                  Tech corridor growth, safety rankings, and quality of life
-                  driving consistent demand. Expect continued 4-6% appreciation.
-                </p>
-                <div className="text-sm text-slate-500">
-                  Hot areas: Inspirada, MacDonald Highlands, Green Valley Ranch
-                </div>
+                <h3 className="font-bold text-slate-900 mb-3">ZIP 89134 (Tournament Hills)</h3>
+                <p className="text-slate-600 text-sm">Median sale price $444,944, down 12.8% in a year; 38 sales; 45 days on market. Tournament Hills itself had 4 sales in 12 months, averaging about $4.01 million.</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-center justify-between mb-4">
-                  <h3 className="font-bold text-slate-900">Summerlin</h3>
-                  <span className="bg-green-100 text-green-700 px-2 py-1 rounded text-xs font-semibold">
-                    Strong Buy
-                  </span>
-                </div>
-                <p className="text-slate-600 text-sm mb-3">
-                  Red Rock views, Downtown Summerlin, and nearby public schools maintain
-                  premium positioning. Limited new inventory keeps values
-                  strong.
-                </p>
-                <div className="text-sm text-slate-500">
-                  Hot areas: The Ridges, Regency at Summerlin, Paseos
-                </div>
+                <h3 className="font-bold text-slate-900 mb-3">Summerlin</h3>
+                <p className="text-slate-600 text-sm">Median sale price $472,500, down 10.1%; 61 sales; 40 days on market.</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-center justify-between mb-4">
-                  <h3 className="font-bold text-slate-900">North Las Vegas</h3>
-                  <span className="bg-blue-100 text-blue-700 px-2 py-1 rounded text-xs font-semibold">
-                    Value Play
-                  </span>
-                </div>
-                <p className="text-slate-600 text-sm mb-3">
-                  Best affordability in the valley. Infrastructure investment
-                  and new retail improving area. First-time buyer sweet spot.
-                </p>
-                <div className="text-sm text-slate-500">
-                  Hot areas: Aliante, Elkhorn, Valley Vista
-                </div>
+                <h3 className="font-bold text-slate-900 mb-3">Henderson</h3>
+                <p className="text-slate-600 text-sm">Median sale price $472,375, down 6.5%; 238 sales; 37 days on market.</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-center justify-between mb-4">
-                  <h3 className="font-bold text-slate-900">
-                    Southwest (Mountains Edge)
-                  </h3>
-                  <span className="bg-blue-100 text-blue-700 px-2 py-1 rounded text-xs font-semibold">
-                    Steady Growth
-                  </span>
-                </div>
-                <p className="text-slate-600 text-sm mb-3">
-                  Community with the valley's largest park. New
-                  construction competing with resales. Solid appreciation.
-                </p>
-                <div className="text-sm text-slate-500">
-                  Hot areas: Exploration Peak, Southern Highlands adjacent
-                </div>
+                <h3 className="font-bold text-slate-900 mb-3">North Las Vegas</h3>
+                <p className="text-slate-600 text-sm">Median sale price $408,000, down 4.0%; 133 sales; 35 days on market.</p>
               </div>
             </div>
           </section>
@@ -408,8 +343,9 @@ export default function MarketInsightsPage() {
                   <li className="flex items-start">
                     <CheckCircle className="h-5 w-5 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Act strategically:</strong> More inventory than
-                      2021-2023, but well-priced homes still move fast
+                      <strong>Use the supply:</strong> The valley had nearly 7
+                      months of supply in November 2026, up from 5 a year
+                      earlier
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -422,8 +358,9 @@ export default function MarketInsightsPage() {
                   <li className="flex items-start">
                     <CheckCircle className="h-5 w-5 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Builder incentives:</strong> Rate buydowns and
-                      credits make new construction competitive
+                      <strong>Ask about builder offers:</strong> Some builders
+                      offer rate buydowns or credits; get each offer in
+                      writing
                     </span>
                   </li>
                 </ul>
@@ -438,7 +375,8 @@ export default function MarketInsightsPage() {
                     <CheckCircle className="h-5 w-5 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
                       <strong>Price correctly:</strong> Overpriced homes sit;
-                      correctly priced homes sell in under 30 days
+                      in November 2026, 69.2% of valley homes sold within 60
+                      days on the market
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -508,7 +446,7 @@ export default function MarketInsightsPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

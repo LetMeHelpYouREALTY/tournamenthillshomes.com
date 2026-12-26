@@ -161,7 +161,7 @@ export const gbpDescription = {
   // Section 1: Who you are/mission (~250 words)
   whoWeAre: `Dr. Jan Duffy is a trusted REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, serving the Las Vegas real estate market since 2008. Backed by Warren Buffett's Berkshire Hathaway—the most recognized name in real estate—Dr. Jan combines local expertise with world-class resources to deliver exceptional results for buyers and sellers alike.
 
-With $127 million in closed transactions and hundreds of satisfied clients, Dr. Jan has earned a reputation for integrity, market knowledge, and personalized service. Whether you're a first-time buyer navigating the process, a luxury home seeker exploring The Ridges or MacDonald Highlands, or a California family relocating for Nevada's tax advantages, Dr. Jan provides the guidance you need to make confident real estate decisions.`,
+With $127 million in closed transactions and hundreds of satisfied clients, Dr. Jan has earned a reputation for integrity, market knowledge, and personalized service. Whether you're a first-time buyer navigating the process, a luxury home seeker exploring The Ridges or MacDonald Highlands, or a California buyer relocating for Nevada's tax advantages, Dr. Jan provides the guidance you need to make confident real estate decisions.`,
 
   // Section 2: What/why - Value proposition (~250 words)
   whatWeDo: `What sets Dr. Jan apart is a commitment to education and advocacy. Clients receive comprehensive market analysis, expert negotiation, and honest advice—not sales pressure. As a Berkshire Hathaway HomeServices agent, Dr. Jan offers access to a global network of 50,000+ agents, world-class marketing for sellers, and off-market opportunities for buyers.
@@ -189,7 +189,7 @@ export const gbpFAQs = [
   {
     question: "Does Dr. Jan help buyers relocating from California?",
     answer:
-      "Yes! California relocation is a specialty. Dr. Jan helps CA buyers understand Nevada's 0% state income tax advantage, compare home values (40-60% lower than comparable CA properties), and find the perfect Las Vegas neighborhood. Call (702) 500-1955 for California relocation assistance.",
+      "Yes! California relocation is a specialty. Dr. Jan helps CA buyers understand Nevada's 0% state income tax advantage, compare home prices (the valley single-family median was $476,000 in November 2026, Las Vegas REALTORS®), and find the perfect Las Vegas neighborhood. Call (702) 500-1955 for California relocation assistance.",
   },
   {
     question: "What 55+ communities does Dr. Jan specialize in?",
@@ -209,9 +209,9 @@ export const gbpFAQs = [
       "Dr. Jan handles sensitive transactions with discretion and professionalism. For probate sales, she coordinates with estate attorneys and ensures court compliance. For divorce sales, she provides neutral representation and works with both parties' attorneys. Call (702) 500-1955 for a confidential consultation.",
   },
   {
-    question: "What is the average home price in Las Vegas in 2026?",
+    question: "What do homes sell for in Las Vegas and Tournament Hills?",
     answer:
-      "As of June 2026, the Las Vegas Valley median is approximately $450,000. Tournament Hills in Summerlin is an ultra-luxury guard-gated enclave where active listings commonly start around $3.5M+. Summerlin overall averages near $625,000. Contact Dr. Jan for a current MLS snapshot for your target community.",
+      "The Las Vegas Valley single-family median was $476,000 in November 2026, down 2.7% from a year earlier (Las Vegas REALTORS®). In Tournament Hills, four homes sold from December 2025 through November 2026 at an average of about $4.01 million (Rechat market data). Contact Dr. Jan for current sales in your target community.",
   },
   {
     question: "Does Dr. Jan work with first-time home buyers?",

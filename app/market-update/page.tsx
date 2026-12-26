@@ -3,8 +3,6 @@ import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
 import {
   Phone,
-  TrendingUp,
-  TrendingDown,
   Home as HomeIcon,
   Calendar,
   DollarSign,
@@ -18,9 +16,9 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   alternates: { canonical: '/market-update' },
   title:
-    "Berkshire Hathaway HomeServices Las Vegas Market Update | January 2026",
+    "Las Vegas & Tournament Hills Market Update | November 2026 | BHHS Nevada",
   description:
-    "Weekly Las Vegas real estate market update from Berkshire Hathaway HomeServices Nevada Properties. Get the latest stats, notable sales, and expert analysis from Dr. Jan Duffy. Call (702) 500-1955.",
+    "November 2026 Las Vegas Valley figures from Las Vegas REALTORS®, the latest Tournament Hills sale and nearby areas from Rechat market data. Dr. Jan Duffy, BHHS Nevada. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Las Vegas market update",
     "Las Vegas real estate market",
@@ -33,11 +31,11 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "NewsArticle",
-  headline: "Las Vegas Real Estate Market Update - Week of January 20, 2026",
+  headline: "Las Vegas and Tournament Hills Market Update - November 2026",
   description:
-    "Weekly market analysis from Berkshire Hathaway HomeServices Nevada Properties covering Las Vegas Valley real estate trends, statistics, and expert insights.",
-  datePublished: "2026-01-20",
-  dateModified: "2026-01-24",
+    "November 2026 Las Vegas Valley figures (Las Vegas REALTORS®) and Tournament Hills and nearby area sales (Rechat market data).",
+  datePublished: "2026-12-26",
+  dateModified: "2026-12-26",
   author: {
     "@type": "Person",
     name: "Dr. Jan Duffy",
@@ -83,13 +81,14 @@ export default function MarketUpdatePage() {
           <div className="max-w-4xl mx-auto text-center mb-12">
             <div className="inline-flex items-center bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Calendar className="h-4 w-4 mr-2" />
-              Week of January 20, 2026
+              November 2026 figures
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
               Berkshire Hathaway HomeServices Las Vegas Market Update
             </h1>
             <p className="text-xl text-slate-600">
-              Your weekly insider report on Las Vegas Valley real estate from{" "}
+              The latest Las Vegas Valley and Tournament Hills numbers, each
+              with its source, from{" "}
               <strong>Berkshire Hathaway HomeServices Nevada Properties</strong>
             </p>
             <div className="flex items-center justify-center mt-6 text-slate-500 text-sm">
@@ -99,126 +98,103 @@ export default function MarketUpdatePage() {
 
           {/* Key Statistics */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold text-slate-900 mb-8 text-center">
-              5 Key Statistics This Week
+            <h2 className="text-2xl font-bold text-slate-900 mb-2 text-center">
+              Las Vegas Valley, November 2026
             </h2>
+            <p className="text-center text-slate-500 text-sm mb-8">
+              Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®
+            </p>
             <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
-              {/* Stat 1 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <DollarSign className="h-6 w-6 text-blue-600" />
+              {[
+                {
+                  icon: DollarSign,
+                  value: "$476,000",
+                  label: "Single-family median",
+                  note: "Down 2.7% in a year",
+                },
+                {
+                  icon: HomeIcon,
+                  value: "1,602",
+                  label: "Single-family homes sold",
+                  note: "November 2026",
+                },
+                {
+                  icon: BarChart3,
+                  value: "7,753",
+                  label: "Homes for sale without offers",
+                  note: "Up 10.2% in a year",
+                },
+                {
+                  icon: Clock,
+                  value: "69.2%",
+                  label: "Sold within 60 days",
+                  note: "Single-family homes",
+                },
+                {
+                  icon: Calendar,
+                  value: "~7 months",
+                  label: "Supply of homes",
+                  note: "5 months a year ago",
+                },
+              ].map(({ icon: Icon, value, label, note }) => (
+                <div
+                  key={label}
+                  className="bg-white border border-slate-200 rounded-xl p-6 text-center"
+                >
+                  <div className="flex items-center justify-center mb-3">
+                    <Icon className="h-6 w-6 text-blue-600" />
+                  </div>
+                  <div className="text-3xl font-bold text-slate-900 mb-1">
+                    {value}
+                  </div>
+                  <div className="text-sm text-slate-500 mb-2">{label}</div>
+                  <div className="text-slate-600 text-sm">{note}</div>
                 </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">
-                  $452,500
-                </div>
-                <div className="text-sm text-slate-500 mb-2">
-                  Median Sale Price
-                </div>
-                <div className="flex items-center justify-center text-green-600 text-sm font-medium">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +1.2% vs last week
-                </div>
-              </div>
-
-              {/* Stat 2 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <HomeIcon className="h-6 w-6 text-blue-600" />
-                </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">
-                  847
-                </div>
-                <div className="text-sm text-slate-500 mb-2">Homes Sold</div>
-                <div className="flex items-center justify-center text-green-600 text-sm font-medium">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +8.3% vs last week
-                </div>
-              </div>
-
-              {/* Stat 3 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <BarChart3 className="h-6 w-6 text-blue-600" />
-                </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">
-                  4,892
-                </div>
-                <div className="text-sm text-slate-500 mb-2">
-                  Active Listings
-                </div>
-                <div className="flex items-center justify-center text-red-600 text-sm font-medium">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -2.1% vs last week
-                </div>
-              </div>
-
-              {/* Stat 4 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <Clock className="h-6 w-6 text-blue-600" />
-                </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">26</div>
-                <div className="text-sm text-slate-500 mb-2">
-                  Avg. Days on Market
-                </div>
-                <div className="flex items-center justify-center text-green-600 text-sm font-medium">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -2 days vs last week
-                </div>
-              </div>
-
-              {/* Stat 5 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <TrendingUp className="h-6 w-6 text-blue-600" />
-                </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">
-                  98.2%
-                </div>
-                <div className="text-sm text-slate-500 mb-2">
-                  List-to-Sale Ratio
-                </div>
-                <div className="flex items-center justify-center text-green-600 text-sm font-medium">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +0.4% vs last week
-                </div>
-              </div>
+              ))}
             </div>
+            <p className="text-center text-slate-600 text-sm mt-6">
+              Condos and townhomes: median $263,500, down 13.3%; 2,779 listed
+              without offers, up 6.4%; 59.8% sold within 60 days. Cash paid for
+              26.7% of sales.
+            </p>
           </section>
 
-          {/* Notable Sale */}
+          {/* Latest Tournament Hills sale */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-2xl font-bold text-slate-900 mb-6">
-              Notable Sale of the Week
+              The Latest Tournament Hills Sale
             </h2>
             <div className="bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl p-8">
               <div className="flex flex-col md:flex-row md:items-center md:justify-between">
                 <div>
                   <div className="text-blue-400 text-sm font-semibold mb-2">
-                    THE RIDGES, SUMMERLIN
+                    TOURNAMENT HILLS, NOVEMBER 2026
                   </div>
                   <h3 className="text-2xl md:text-3xl font-bold mb-2">
-                    $4.2 Million | Custom Estate
+                    $3,650,000 sale
                   </h3>
                   <p className="text-slate-300 mb-4 md:mb-0">
-                    6 Bed | 7 Bath | 8,400 SF | Strip & Mountain Views
+                    About $837 a square foot · 94.8% of the last list price
                   </p>
                 </div>
                 <div className="text-right">
                   <div className="text-4xl font-bold text-green-400">
-                    12 Days
+                    18 Days
                   </div>
                   <div className="text-slate-400">On Market</div>
                 </div>
               </div>
               <div className="mt-6 pt-6 border-t border-slate-700">
                 <p className="text-slate-300">
-                  <strong className="text-white">Why it matters:</strong> This
-                  sale demonstrates continued strength in the luxury market. The
-                  property sold at 97% of asking price after just 12 days—well
-                  below the luxury segment's 67-day average. California
-                  relocators continue to drive demand for premium properties in
-                  guard-gated communities.
+                  <strong className="text-white">Why it matters:</strong> It
+                  was the only Tournament Hills sale in November and the fourth
+                  in 12 months. The other three took 95 to 132 days. One home
+                  went under contract in November, and two were listed for
+                  sale.
+                </p>
+                <p className="text-slate-500 text-xs mt-3">
+                  Source: Rechat market data, area &ldquo;Tournament
+                  Hills&rdquo;, November 2026.
                 </p>
               </div>
             </div>
@@ -293,25 +269,26 @@ export default function MarketUpdatePage() {
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-green-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Get pre-approved now.</strong> With homes selling
-                      in 26 days average, you need to be ready to make offers
-                      immediately.
+                      <strong>Get pre-approved now.</strong> In Tournament
+                      Hills, only two homes were listed in November. When the
+                      right one appears, you need to be ready to offer.
                     </span>
                   </li>
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-green-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Expect to pay close to asking.</strong> The 98.2%
-                      list-to-sale ratio means significant discounts are rare in
-                      this market.
+                      <strong>Know the room to negotiate.</strong> In ZIP 89134,
+                      November sales closed at a median of 93.7% of list price
+                      (Rechat). Valley supply is near 7 months, up from 5.
                     </span>
                   </li>
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-green-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Consider acting before spring.</strong> Declining
-                      inventory suggests more competition ahead.
-                      January/February can offer less crowded conditions.
+                      <strong>Watch the rate.</strong> Freddie Mac&apos;s 30-year
+                      fixed averaged 7.21% the week of December 24, 2026, up
+                      from 6.18% a year earlier. Ask a lender for your own
+                      quote.
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -376,9 +353,13 @@ export default function MarketUpdatePage() {
 
           {/* Market by Area */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold text-slate-900 mb-6">
-              This Week by Area
+            <h2 className="text-2xl font-bold text-slate-900 mb-2">
+              November 2026 by Area
             </h2>
+            <p className="text-slate-500 text-sm mb-6">
+              Source: Rechat market data, all residential, November 2026, for
+              each area as named. Change is against November 2025.
+            </p>
             <div className="overflow-x-auto">
               <table className="w-full bg-white border border-slate-200 rounded-xl overflow-hidden">
                 <thead className="bg-slate-50">
@@ -387,74 +368,64 @@ export default function MarketUpdatePage() {
                       Area
                     </th>
                     <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">
-                      Median Price
+                      Median Sale Price
                     </th>
                     <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">
-                      Week Δ
+                      Change in a Year
                     </th>
                     <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">
                       Homes Sold
                     </th>
                     <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">
-                      Avg. DOM
+                      Days on Market
                     </th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-200">
                   <tr>
                     <td className="px-6 py-4 font-medium text-slate-900">
+                      ZIP code 89134
+                    </td>
+                    <td className="px-6 py-4 text-right">$444,944</td>
+                    <td className="px-6 py-4 text-right">-12.8%</td>
+                    <td className="px-6 py-4 text-right">38</td>
+                    <td className="px-6 py-4 text-right">45 days</td>
+                  </tr>
+                  <tr>
+                    <td className="px-6 py-4 font-medium text-slate-900">
                       Summerlin
                     </td>
-                    <td className="px-6 py-4 text-right">$628,000</td>
-                    <td className="px-6 py-4 text-right text-green-600">
-                      +1.8%
-                    </td>
-                    <td className="px-6 py-4 text-right">142</td>
-                    <td className="px-6 py-4 text-right">21 days</td>
+                    <td className="px-6 py-4 text-right">$472,500</td>
+                    <td className="px-6 py-4 text-right">-10.1%</td>
+                    <td className="px-6 py-4 text-right">61</td>
+                    <td className="px-6 py-4 text-right">40 days</td>
                   </tr>
                   <tr>
                     <td className="px-6 py-4 font-medium text-slate-900">
                       Henderson
                     </td>
-                    <td className="px-6 py-4 text-right">$487,500</td>
-                    <td className="px-6 py-4 text-right text-green-600">
-                      +1.1%
-                    </td>
-                    <td className="px-6 py-4 text-right">198</td>
-                    <td className="px-6 py-4 text-right">23 days</td>
-                  </tr>
-                  <tr>
-                    <td className="px-6 py-4 font-medium text-slate-900">
-                      Las Vegas (Central)
-                    </td>
-                    <td className="px-6 py-4 text-right">$425,000</td>
-                    <td className="px-6 py-4 text-right text-green-600">
-                      +0.8%
-                    </td>
-                    <td className="px-6 py-4 text-right">287</td>
-                    <td className="px-6 py-4 text-right">28 days</td>
+                    <td className="px-6 py-4 text-right">$472,375</td>
+                    <td className="px-6 py-4 text-right">-6.5%</td>
+                    <td className="px-6 py-4 text-right">238</td>
+                    <td className="px-6 py-4 text-right">37 days</td>
                   </tr>
                   <tr>
                     <td className="px-6 py-4 font-medium text-slate-900">
                       North Las Vegas
                     </td>
-                    <td className="px-6 py-4 text-right">$387,000</td>
-                    <td className="px-6 py-4 text-right text-green-600">
-                      +0.5%
-                    </td>
-                    <td className="px-6 py-4 text-right">156</td>
-                    <td className="px-6 py-4 text-right">31 days</td>
+                    <td className="px-6 py-4 text-right">$408,000</td>
+                    <td className="px-6 py-4 text-right">-4.0%</td>
+                    <td className="px-6 py-4 text-right">133</td>
+                    <td className="px-6 py-4 text-right">35 days</td>
                   </tr>
                   <tr>
                     <td className="px-6 py-4 font-medium text-slate-900">
-                      Southwest (Mountains Edge)
+                      Mountain&apos;s Edge
                     </td>
-                    <td className="px-6 py-4 text-right">$478,000</td>
-                    <td className="px-6 py-4 text-right text-green-600">
-                      +1.3%
-                    </td>
-                    <td className="px-6 py-4 text-right">64</td>
-                    <td className="px-6 py-4 text-right">26 days</td>
+                    <td className="px-6 py-4 text-right">$482,450</td>
+                    <td className="px-6 py-4 text-right">+7.4%</td>
+                    <td className="px-6 py-4 text-right">14</td>
+                    <td className="px-6 py-4 text-right">38 days</td>
                   </tr>
                 </tbody>
               </table>
@@ -516,7 +487,8 @@ export default function MarketUpdatePage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-12">
-          Last Updated: January 24, 2026 | Data Source: Las Vegas REALTORS® MLS
+          Last Updated: December 26, 2026 | Sources: Las Vegas REALTORS®,
+          Rechat market data, Freddie Mac
         </div>
       </main>
       <Footer />

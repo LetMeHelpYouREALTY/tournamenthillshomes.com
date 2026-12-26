@@ -610,7 +610,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     neighborhood: "Tournament Hills",
     tagline: "Tournament Hills Homes for Sale",
     description:
-      "Tournament Hills homes for sale in Summerlin West, Las Vegas (89134). Guard-gated TPC Summerlin golf listings with Dr. Jan Duffy, BHHS Nevada Properties.",
+      "Tournament Hills homes for sale in Summerlin's The Hills South village, Las Vegas (89134). Guard-gated custom homes next to TPC Summerlin with Dr. Jan Duffy, BHHS Nevada Properties.",
     heroHeadline: "Tournament Hills Homes for Sale",
     heroSubheadline:
       "Guard-gated luxury living in Summerlin's premier TPC Summerlin golf community.",
@@ -620,8 +620,8 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
       "Tournament Hills Summerlin reviews",
       "Tournament Hills HOA fees",
       "Tournament Hills Las Vegas map",
-      "Who lives in Tournament Hills",
-      "TPC Las Vegas homes",
+      "Tournament Hills custom homes",
+      "TPC Summerlin homes",
       "89134 luxury homes",
     ],
     pageType: "luxury",
@@ -629,7 +629,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     ctaBadge: "Tournament Hills Expert",
     ctaHeadline: "Find Your Tournament Hills Home",
     ctaSubheadline:
-      "I know every listing in Tournament Hills — guard-gated golf living with Strip and mountain views.",
+      "Guard-gated custom homes next to TPC Summerlin. Call for new listings and recent sales.",
   },
   "trilogysunstonehomes.com": {
     domain: "trilogysunstonehomes.com",

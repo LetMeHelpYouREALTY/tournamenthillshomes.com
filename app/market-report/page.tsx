@@ -1,26 +1,18 @@
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
-import {
-  TrendingUp,
-  TrendingDown,
-  Home,
-  Calendar,
-  DollarSign,
-  BarChart,
-  Phone,
-} from "lucide-react";
+import { Home, DollarSign, Phone } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: { canonical: '/market-report' },
   title:
-    "Las Vegas Real Estate Market Report January 2026 | Berkshire Hathaway HomeServices",
+    "Tournament Hills & Las Vegas Market Report, November 2026 | BHHS Nevada",
   description:
-    "Get the latest Las Vegas real estate market statistics for January 2026. Median prices, days on market, inventory levels, and expert analysis from Berkshire Hathaway HomeServices Nevada Properties.",
+    "Tournament Hills sales for December 2025 – November 2026, ZIP 89134 and nearby areas for November 2026 (Rechat market data), and Las Vegas Valley figures from Las Vegas REALTORS®.",
   keywords: [
     "Las Vegas real estate market",
-    "Las Vegas home prices 2026",
+    "Tournament Hills home sales",
     "Henderson real estate market",
     "Nevada housing market",
     "Berkshire Hathaway market report",
@@ -31,13 +23,13 @@ export const metadata: Metadata = {
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Report - January 2026",
+  name: "Tournament Hills and Las Vegas Market Report - November 2026",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
     worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
   },
-  datePublished: "2026-01-23",
+  datePublished: "2026-12-26",
   about: {
     "@type": "Place",
     name: "Las Vegas, Nevada",
@@ -60,109 +52,95 @@ export default function MarketReportPage() {
               Berkshire Hathaway HomeServices Market Intelligence
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Las Vegas Real Estate Market Report
+              Tournament Hills & Las Vegas Market Report
             </h1>
             <p className="text-xl text-slate-600">
-              January 2026 | Expert analysis from{" "}
-              <strong>Berkshire Hathaway HomeServices Nevada Properties</strong>
+              November 2026 figures, gathered by{" "}
+              <strong>Berkshire Hathaway HomeServices Nevada Properties</strong>.
+              Each number names its source.
             </p>
           </div>
 
-          {/* Key Stats Overview */}
+          {/* Tournament Hills */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | January 2026
+            <h2 className="text-2xl font-bold mb-2 text-center">
+              Tournament Hills, December 2025 – November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              Four sales in 12 months is too few for a steady median, so this is
+              the average sale (total sales ÷ homes sold).
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  $450,000
+              {[
+                { value: "4", label: "Homes sold" },
+                { value: "$4.01M", label: "Average sale" },
+                { value: "$674", label: "Average price per sq ft" },
+                { value: "91", label: "Average days on market" },
+              ].map(({ value, label }) => (
+                <div key={label} className="text-center">
+                  <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
+                    {value}
+                  </div>
+                  <div className="text-slate-300 text-sm">{label}</div>
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  28
-                </div>
-                <div className="text-slate-300 text-sm">Days on Market</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -3 days
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  4,850
-                </div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
-                  +12% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  2.1
-                </div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
-                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
-                </div>
-              </div>
+              ))}
             </div>
+            <p className="text-slate-300 text-sm text-center mt-8">
+              Sales: $2.92M (January 2026), $3.675M (June), $5.8M (August) and
+              $3.65M (November). Two homes were listed for sale in November
+              2026.
+            </p>
+            <p className="text-slate-500 text-xs text-center mt-2">
+              Source: Rechat market data, area &ldquo;Tournament Hills&rdquo;,
+              all residential, December 2025 – November 2026.
+            </p>
           </section>
 
           {/* Area Breakdown */}
           <section className="mb-16 max-w-6xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Market Data by Area
+            <h2 className="text-3xl font-bold text-slate-900 mb-2 text-center">
+              Nearby Areas, November 2026
             </h2>
+            <p className="text-center text-slate-500 text-sm mb-8">
+              Source: Rechat market data, all residential, November 2026, for
+              each area as named. Change is against November 2025.
+            </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
                 {
-                  area: "Las Vegas (Overall)",
-                  median: "$450,000",
-                  change: "+4.2%",
-                  dom: 28,
-                  trend: "up",
-                },
-                {
-                  area: "Henderson",
-                  median: "$485,000",
-                  change: "+5.1%",
-                  dom: 24,
-                  trend: "up",
+                  area: "ZIP code 89134",
+                  median: "$444,944",
+                  change: "-12.8%",
+                  dom: 45,
+                  sold: 38,
                 },
                 {
                   area: "Summerlin",
-                  median: "$625,000",
-                  change: "+6.8%",
-                  dom: 22,
-                  trend: "up",
+                  median: "$472,500",
+                  change: "-10.1%",
+                  dom: 40,
+                  sold: 61,
+                },
+                {
+                  area: "Henderson",
+                  median: "$472,375",
+                  change: "-6.5%",
+                  dom: 37,
+                  sold: 238,
                 },
                 {
                   area: "North Las Vegas",
-                  median: "$385,000",
-                  change: "+3.2%",
-                  dom: 32,
-                  trend: "up",
-                },
-                {
-                  area: "Southern Highlands",
-                  median: "$750,000",
-                  change: "+7.2%",
+                  median: "$408,000",
+                  change: "-4.0%",
                   dom: 35,
-                  trend: "up",
+                  sold: 133,
                 },
                 {
-                  area: "Luxury ($1M+)",
-                  median: "$1,200,000",
-                  change: "+8.5%",
-                  dom: 45,
-                  trend: "up",
+                  area: "Centennial Hills",
+                  median: "$470,000",
+                  change: "+5.0%",
+                  dom: 37,
+                  sold: 156,
                 },
               ].map((item) => (
                 <div
@@ -174,29 +152,82 @@ export default function MarketReportPage() {
                   </h3>
                   <div className="space-y-3">
                     <div className="flex justify-between">
-                      <span className="text-slate-600">Median Price</span>
+                      <span className="text-slate-600">Median sale price</span>
                       <span className="font-semibold text-slate-900">
                         {item.median}
                       </span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-slate-600">YoY Change</span>
-                      <span
-                        className={`font-semibold ${item.trend === "up" ? "text-green-600" : "text-red-600"}`}
-                      >
+                      <span className="text-slate-600">Change in a year</span>
+                      <span className="font-semibold text-slate-900">
                         {item.change}
                       </span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-slate-600">Days on Market</span>
+                      <span className="text-slate-600">Days on market</span>
                       <span className="font-semibold text-slate-900">
                         {item.dom} days
+                      </span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-slate-600">Homes sold</span>
+                      <span className="font-semibold text-slate-900">
+                        {item.sold}
                       </span>
                     </div>
                   </div>
                 </div>
               ))}
+              <div className="bg-white border border-slate-200 rounded-lg p-6">
+                <h3 className="font-bold text-lg text-slate-900 mb-4">
+                  The Ridges (12 months)
+                </h3>
+                <p className="text-slate-600 text-sm">
+                  56 homes sold from December 2025 through November 2026 at an
+                  average of about $3.34 million and about $662 a square foot;
+                  50 were listed for sale in November 2026. Monthly sales are
+                  too few for a steady median.
+                </p>
+              </div>
             </div>
+          </section>
+
+          {/* Valley */}
+          <section className="mb-16 max-w-5xl mx-auto">
+            <h2 className="text-3xl font-bold text-slate-900 mb-2 text-center">
+              Las Vegas Valley, November 2026
+            </h2>
+            <p className="text-center text-slate-500 text-sm mb-8">
+              Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®
+              (released December 8, 2026)
+            </p>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-slate-50 rounded-lg p-6">
+                <h3 className="font-bold text-slate-900 mb-3">
+                  Single-family homes
+                </h3>
+                <ul className="space-y-2 text-slate-700 text-sm">
+                  <li>Median price $476,000, down 2.7% from a year earlier</li>
+                  <li>1,602 sold in November</li>
+                  <li>7,753 for sale without offers, up 10.2%</li>
+                  <li>69.2% sold within 60 days</li>
+                </ul>
+              </div>
+              <div className="bg-slate-50 rounded-lg p-6">
+                <h3 className="font-bold text-slate-900 mb-3">
+                  Condos and townhomes
+                </h3>
+                <ul className="space-y-2 text-slate-700 text-sm">
+                  <li>Median price $263,500, down 13.3%</li>
+                  <li>2,779 for sale without offers, up 6.4%</li>
+                  <li>59.8% sold within 60 days</li>
+                </ul>
+              </div>
+            </div>
+            <p className="text-slate-600 text-sm mt-6 text-center">
+              The valley had nearly 7 months of supply, up from 5 a year
+              earlier, and 26.7% of sales were paid in cash.
+            </p>
           </section>
 
           {/* Expert Analysis */}
@@ -226,10 +257,10 @@ export default function MarketReportPage() {
                   For Buyers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• More inventory = more choices</li>
-                  <li>• Negotiating power is returning</li>
-                  <li>• Interest rates stabilizing around 6.5%</li>
-                  <li>• New construction offering incentives</li>
+                  <li>• 7,753 single-family homes for sale without offers in the valley</li>
+                  <li>• Nearly 7 months of supply, up from 5 a year ago</li>
+                  <li>• 30-year fixed rate averaged 7.21% (Freddie Mac, week of Dec 24, 2026)</li>
+                  <li>• In Tournament Hills, only 2 homes were listed in November</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -238,52 +269,11 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
+                  <li>• Valley median down 2.7% from a year earlier</li>
                   <li>• Proper pricing is crucial</li>
-                  <li>• 4.2% appreciation in past year</li>
-                  <li>• Well-priced homes sell in under 30 days</li>
+                  <li>• 69.2% of valley homes sold within 60 days</li>
+                  <li>• Tournament Hills sales averaged about 91 days on market</li>
                 </ul>
-              </div>
-            </div>
-          </section>
-
-          {/* Market Trends */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Key Market Trends to Watch
-            </h2>
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <TrendingUp className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">California Migration</h3>
-                <p className="text-slate-600 text-sm">
-                  Continued influx of California buyers seeking affordability
-                  and no state income tax. Summerlin and Henderson remain top
-                  destinations.
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <Home className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">New Construction</h3>
-                <p className="text-slate-600 text-sm">
-                  Builders offering significant incentives including rate
-                  buydowns, closing cost credits, and upgrades. Great time for
-                  new home buyers.
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <BarChart className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">Luxury Strength</h3>
-                <p className="text-slate-600 text-sm">
-                  The $1M+ segment showing strongest appreciation at 8.5% YoY.
-                  The Ridges and Southern Highlands leading the luxury market.
-                </p>
               </div>
             </div>
           </section>
@@ -296,20 +286,20 @@ export default function MarketReportPage() {
             <div className="space-y-4">
               {[
                 {
-                  q: "Is now a good time to buy in Las Vegas?",
-                  a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes are still moving quickly, but you won't face the bidding wars of 2021-2022.",
+                  q: "How many Tournament Hills homes sell in a year?",
+                  a: "Very few. Four sold from December 2025 through November 2026, and two were listed for sale in November 2026 (Rechat market data). Buyers often wait months for the right home, and sellers should price against the closest recent sales.",
                 },
                 {
-                  q: "Should I wait for prices to drop?",
-                  a: "Las Vegas prices have historically been resilient. Current appreciation of 4.2% YoY, strong job growth, and continued California migration suggest prices will remain stable or continue gradual increases. Waiting typically costs more than potential savings.",
+                  q: "Are Las Vegas prices going up or down?",
+                  a: "Across the valley, the November 2026 single-family median was $476,000, down 2.7% from a year earlier, and the condo median was $263,500, down 13.3% (Las Vegas REALTORS®). In ZIP 89134 the November median was $444,944, down 12.8% (Rechat). Nobody can promise where prices go next.",
                 },
                 {
                   q: "Is this a buyer's or seller's market?",
-                  a: "With 2.1 months of inventory, Las Vegas is technically still a seller's market (6 months is balanced). However, buyers have more leverage than they've had since 2019. It's a balanced environment that rewards proper pricing.",
+                  a: "The valley had nearly 7 months of supply in November 2026, up from 5 a year earlier (Las Vegas REALTORS®). About 6 months is often called balanced, so buyers have more choice and time to negotiate than a year ago.",
                 },
                 {
                   q: "What's happening with interest rates?",
-                  a: "Rates have stabilized around 6.5% for conventional loans. Many buyers are using builder incentives or rate buydowns to achieve effective rates in the low 5% range. VA and FHA options remain competitive.",
+                  a: "Freddie Mac's survey put the 30-year fixed rate at an average of 7.21% the week of December 24, 2026, up from 7.15% the week before and 6.18% a year earlier. Your own rate depends on your loan and credit; ask a lender for a quote.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -345,7 +335,7 @@ export default function MarketReportPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

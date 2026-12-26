@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/55-plus-communities/sun-city-summerlin' },
   title: "Sun City Summerlin Homes for Sale | Berkshire Hathaway HomeServices",
   description:
-    "Nevada's largest 55+ community. Sun City Summerlin homes from $320K-$850K. 3 golf courses, 4 rec centers, 100+ clubs. Dr. Jan Duffy, BHHS specialist. Call (702) 500-1955.",
+    "Nevada's largest 55+ community. November 2026 median sale price $400,000 (Rechat). 3 golf courses, 4 rec centers, 100+ clubs. Dr. Jan Duffy, BHHS specialist. Call (702) 500-1955.",
   keywords: [
     "Sun City Summerlin homes for sale",
     "Sun City Summerlin Las Vegas",
@@ -95,15 +95,19 @@ export default function SunCitySummerlinPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-amber-400 mb-1">
-                  $320K-$850K
+                  $400,000
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">
+                  Median Sale, Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-amber-400 mb-1">
-                  $155-$195
+                  472
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-slate-300 text-sm">
+                  Sales, Dec 2025 – Nov 2026
+                </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">7,700+</div>
@@ -116,6 +120,11 @@ export default function SunCitySummerlinPage() {
                 <div className="text-slate-300 text-sm">Age Requirement</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Sales figures: Rechat market data, area &ldquo;Sun City
+              Summerlin&rdquo;, all residential. 186 homes were listed for sale
+              in November 2026.
+            </p>
           </section>
 
           {/* About */}
@@ -212,8 +221,7 @@ export default function SunCitySummerlinPage() {
                 <h3 className="font-bold text-slate-900 mb-2">The Highlands</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Original section with mature landscaping. Walking distance to
-                  Highland Falls golf and Mountain Shadows rec center. Homes
-                  $320K-$500K.
+                  Highland Falls golf and Mountain Shadows rec center.
                 </p>
                 <div className="text-xs text-slate-500">
                   Best for: Golf lovers, budget-conscious buyers
@@ -223,7 +231,7 @@ export default function SunCitySummerlinPage() {
                 <h3 className="font-bold text-slate-900 mb-2">Sun Terrace</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Elevated homes with Strip and mountain views. Near Sun Shadows
-                  rec center. Premium lots command $450K-$700K.
+                  rec center.
                 </p>
                 <div className="text-xs text-slate-500">
                   Best for: View seekers, larger homes
@@ -233,7 +241,7 @@ export default function SunCitySummerlinPage() {
                 <h3 className="font-bold text-slate-900 mb-2">Eagle Crest</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Newer section (2000s) with updated floor plans. Adjacent to
-                  Eagle Crest golf course. Homes $400K-$650K.
+                  Eagle Crest golf course.
                 </p>
                 <div className="text-xs text-slate-500">
                   Best for: Modern amenities, golf course views
@@ -245,7 +253,7 @@ export default function SunCitySummerlinPage() {
                 </h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Premium custom and semi-custom homes. Largest lots, highest
-                  elevations, best views. $600K-$850K+.
+                  elevations, best views.
                 </p>
                 <div className="text-xs text-slate-500">
                   Best for: Luxury buyers, privacy
@@ -264,11 +272,11 @@ export default function SunCitySummerlinPage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Lowest HOA fees in Las Vegas 55+ market
+                    One association covers the amenities
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    $155-$195/month includes all amenities—significantly less
-                    than newer communities
+                    Dues change each year; get the current amount and what it
+                    covers from the resale package
                   </p>
                 </div>
               </div>
@@ -358,7 +366,7 @@ export default function SunCitySummerlinPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />

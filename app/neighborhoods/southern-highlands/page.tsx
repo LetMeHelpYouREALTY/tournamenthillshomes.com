@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title:
     "Berkshire Hathaway HomeServices Southern Highlands | Las Vegas Golf Community",
   description:
-    "Find Southern Highlands homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in this premier golf community. Median price $750K. Call (702) 500-1955.",
+    "Find Southern Highlands homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy covers this southwest golf community. 264 sales in the 12 months to November 2026 (Rechat). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Southern Highlands",
     "Southern Highlands homes for sale",
@@ -25,10 +25,10 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in Southern Highlands?",
+      name: "What do Southern Highlands homes sell for?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Southern Highlands' median home price is $750,000, up 7.2% year-over-year. Prices range from $500,000 for non-gated homes to over $3 million in guard-gated sections.",
+        text: "From December 2025 through November 2026, 264 Southern Highlands homes sold at an average of about $1.07 million (total sales divided by homes sold), and 119 were listed for sale in November 2026 (Rechat market data, area \"Southern Highlands\"). Guard-gated golf homes pull the average well above a typical sale; the November median was $637,500 on 10 sales.",
       },
     },
     {
@@ -102,34 +102,37 @@ export default function SouthernHighlandsPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Southern Highlands Market | January 2026
+              Southern Highlands Market | 12 Months to November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $750,000
+                  264
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  35 Days
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  $1.07M
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-slate-300 text-sm">Average Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">156</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  ~34 Days
+                </div>
+                <div className="text-slate-300 text-sm">Average Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +7.2%
+                <div className="text-3xl font-bold text-blue-400 mb-1">
+                  119
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Homes for Sale, Nov.</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">
+              Source: Rechat market data, area “Southern Highlands”, all residential, December 2025 – November 2026. Average = total sales ÷ homes sold, weighted by each month’s sales.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -166,9 +169,9 @@ export default function SouthernHighlandsPage() {
                 over two decades. Dr. Jan Duffy understands the community's
                 various sections—from the guard-gated luxury estates surrounding
                 the golf course to the neighborhoods in the
-                community's newer phases. Whether you're seeking a golf course
-                lot with Strip views or a spacious family home with top-rated
-                schools, BHHS has the local expertise to guide your search.
+                community's newer phases. Whether you&apos;re seeking a golf course
+                lot with Strip views or a four- or five-bedroom home near a
+                park, BHHS has the local expertise to guide your search.
               </p>
 
               {/* Community Highlights */}
@@ -212,12 +215,13 @@ export default function SouthernHighlandsPage() {
 
               {/* Schools */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
-                Southern Highlands School Districts
+                Schools Near Southern Highlands
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Southern Highlands is served by Clark County School District
-                  with some of southwest Las Vegas's highest-rated schools:
+                  Southern Highlands is in the Clark County School District.
+                  Schools in and near the area include the ones below; zones
+                  change, so check any address with CCSD&apos;s zoning search.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -225,7 +229,7 @@ export default function SouthernHighlandsPage() {
                       Elementary Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Elise Wolff Elementary (9/10)</li>
+                      <li>• Elise Wolff Elementary</li>
                       <li>• Janet Lundahl Elementary</li>
                       <li>• Robert Forbuss Elementary</li>
                       <li>• Floyd Elementary</li>
@@ -236,7 +240,7 @@ export default function SouthernHighlandsPage() {
                       Middle & High Schools
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Liberty High School</li>
                       <li>• Del Webb Middle School</li>
                       <li>• Mannion Middle School</li>
@@ -413,15 +417,13 @@ export default function SouthernHighlandsPage() {
               </div>
 
               <p className="mt-8">
-                The Southern Highlands market currently shows{" "}
-                <strong>156 active listings</strong> with homes averaging{" "}
-                <strong>35 days on market</strong>. The median price of{" "}
-                <strong>$750,000</strong>
-                reflects strong appreciation of 7.2% year-over-year, driven by
-                demand from buyers seeking luxury without the premium prices of
-                The Ridges or MacDonald Highlands. Properties range from
-                $500,000 in non-gated sections to over $3 million for golf
-                course estates.
+                From December 2025 through November 2026,{" "}
+                <strong>264 homes sold</strong> in Southern Highlands at an
+                average of about <strong>$1.07 million</strong>, with an
+                average of about 34 days on market, and{" "}
+                <strong>119 homes</strong> were for sale in November 2026
+                (Rechat market data). Prices run from homes in non-gated
+                sections to guard-gated golf course estates.
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for
@@ -462,13 +464,15 @@ export default function SouthernHighlandsPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Southern Highlands?
+                  What do Southern Highlands homes sell for?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Southern Highlands' median home price is
-                  $750,000, up 7.2% year-over-year. Prices range from $500,000
-                  for non-gated homes to over $3 million in guard-gated
-                  sections.
+                  From December 2025 through November 2026, 264 Southern
+                  Highlands homes sold at an average of about $1.07 million
+                  (total sales ÷ homes sold), and 119 were listed for sale in
+                  November 2026 (Rechat market data). Guard-gated golf homes
+                  pull the average above a typical sale; the November median
+                  was $637,500 on 10 sales.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -530,7 +534,7 @@ export default function SouthernHighlandsPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <Footer />
