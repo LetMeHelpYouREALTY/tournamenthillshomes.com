@@ -50,8 +50,6 @@ export const agentStats = {
   servingSince: 2008,
   transactionsClosed: 500,
   volumeClosed: "$127M+",
-  averageRating: 5.0,
-  reviewCount: 50,
 };
 
 // Value Propositions
@@ -90,7 +88,6 @@ export const neighborhoods = [
     description:
       "Nevada's second-largest city with master-planned neighborhoods",
     highlights: [
-      "Public crime data online",
       "Nearby public schools",
       "Lake Las Vegas",
       "Green Valley",

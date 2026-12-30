@@ -162,7 +162,7 @@ const communities = [
       "Henderson's premier 55+ community",
       "2 championship golf courses",
       "Stunning mountain views",
-      "Henderson location with public crime data online",
+      "Henderson location",
     ],
     description:
       "Henderson's premier 55+ community with stunning mountain views and championship golf.",

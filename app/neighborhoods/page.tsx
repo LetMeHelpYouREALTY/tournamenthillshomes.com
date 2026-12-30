@@ -46,7 +46,7 @@ const neighborhoods = [
     priceNote: "Median, Nov 2026",
     description:
       "Nevada's second-largest city, with master-planned neighborhoods and Lake Las Vegas",
-    highlights: ["Public Crime Maps", "City Parks", "Lake Las Vegas", "Green Valley"],
+    highlights: ["City Parks", "Lake Las Vegas", "Green Valley"],
     features: "Condos to custom homes, city parks, commutes to the airport",
   },
   {
@@ -196,23 +196,6 @@ export default function NeighborhoodsPage() {
                   </div>
                 </Link>
               ))}
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Every Las Vegas neighborhood has its own personality. Whether
-                you want the parks of Summerlin, the established
-                charm of Green Valley, or the luxury of The Ridges, I'll help
-                you find the community that matches your lifestyle. That's the
-                Berkshire Hathaway HomeServices difference—personalized guidance
-                backed by local expertise."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, BHHS Nevada Properties
-              </cite>
             </div>
           </section>
 

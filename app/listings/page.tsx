@@ -109,7 +109,7 @@ const neighborhoods = [
   {
     name: "Henderson",
     description:
-      "Nevada's second-largest city with master-planned communities and public crime data",
+      "Nevada's second-largest city with master-planned communities",
     medianPrice: "$472,375",
     daysOnMarket: 37,
   },

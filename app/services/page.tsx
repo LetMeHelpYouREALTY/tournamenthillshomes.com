@@ -436,7 +436,7 @@ export default function ServicesPage() {
               empire. This isn't just a logo; it's a commitment to putting your
               interests first.
             </p>
-            <div className="grid md:grid-cols-4 gap-6 text-center mb-8">
+            <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">
                   50,000+
@@ -454,12 +454,6 @@ export default function ServicesPage() {
                   $127M+
                 </div>
                 <div className="text-slate-300 text-sm">Volume Closed</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">
-                  5.0★
-                </div>
-                <div className="text-slate-300 text-sm">Client Rating</div>
               </div>
             </div>
             <div className="grid md:grid-cols-3 gap-6">

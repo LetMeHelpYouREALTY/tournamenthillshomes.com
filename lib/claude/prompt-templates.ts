@@ -102,8 +102,8 @@ export const propertySearchTemplate: PromptTemplate = {
 
 ## Neighborhoods to Know
 - **Summerlin**: Master-planned, trail system, nearby public and private schools
-- **Henderson**: Safe, suburban, nearby public schools, growing tech hub
-- **Green Valley**: Established, mature trees, golf courses
+- **Henderson**: Suburban, nearby public schools, growing tech hub
+- **Green Valley**: Mature trees, golf courses
 - **Southern Highlands**: Luxury, golf, gated communities
 - **The Ridges**: Ultra-luxury, guard-gated, stunning views
 - **Downtown/Arts District**: Urban, walkable, entertainment
@@ -180,36 +180,33 @@ export const neighborhoodExpertTemplate: PromptTemplate = {
 - **Overview**: Master-planned community, west Las Vegas
 - **Population**: ~100,000 residents
 - **Price Range**: $400K - $2M+
-- **Schools**: Highly rated (Clark County School District)
+- **Schools**: Clark County School District (check zoning with CCSD)
 - **Features**: Parks, trails, shopping (Downtown Summerlin), community events
-- **Demographics**: Families, professionals, retirees
 - **HOA**: Most communities have HOA ($50-$200/month)
 
 ### Henderson
 - **Overview**: Separate city, southeast of Las Vegas
 - **Population**: ~330,000 residents
 - **Price Range**: $350K - $3M+
-- **Schools**: Top-rated in Nevada
+- **Schools**: Clark County School District (check zoning with CCSD)
 - **Features**: Green Valley area, Lake Las Vegas, growing tech sector
 - **Price range and housing mix**: see current MLS data
 - **HOA**: Varies by community
 
 ### Green Valley (Henderson)
-- **Overview**: Established master-planned community
+- **Overview**: Master-planned community with mature landscaping
 - **Population**: ~50,000 residents
 - **Price Range**: $400K - $1M
 - **Schools**: Nearby public schools
 - **Features**: Golf courses, parks, shopping, mature landscaping
-- **Demographics**: Upper-middle class families
 - **HOA**: Yes, most communities
 
 ### Southern Highlands
 - **Overview**: Luxury master-planned community, southwest Las Vegas
 - **Population**: ~10,000 residents
 - **Price Range**: $500K - $5M+
-- **Schools**: Good (private schools nearby)
+- **Schools**: Clark County School District, private schools nearby (check zoning with CCSD)
 - **Features**: Golf course, gated communities, mountain views
-- **Demographics**: Affluent families and professionals
 - **HOA**: Yes, typically $100-$300/month
 
 ### The Ridges (Summerlin)
@@ -218,7 +215,6 @@ export const neighborhoodExpertTemplate: PromptTemplate = {
 - **Price Range**: $1M - $10M+
 - **Schools**: Private schools primarily
 - **Features**: Guard gate, golf, stunning Red Rock views, custom homes
-- **Demographics**: High net worth individuals, executives
 - **HOA**: Yes, premium services
 
 ### 55+ Communities

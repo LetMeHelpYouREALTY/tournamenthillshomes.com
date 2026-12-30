@@ -61,7 +61,7 @@ const popularRelocationAreas = [
     name: "Henderson",
     best: "Condos to custom homes, city parks",
     highlights:
-      "Public crime maps online, city parks and libraries, Lake Las Vegas, many master plans",
+      "City parks and libraries, Lake Las Vegas, many master plans",
     from: "$472,375 median, Nov 2026",
   },
   {

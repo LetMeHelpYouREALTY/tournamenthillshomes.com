@@ -446,7 +446,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
       "Search Henderson NV homes for sale. Expert Henderson real estate guidance from Dr. Jan Duffy.",
     heroHeadline: "Search Homes in Henderson, NV",
     heroSubheadline:
-      "Master-planned communities, parks, and public crime data online.",
+      "Master-planned communities and parks.",
     keywords: [
       "Henderson NV homes for sale",
       "Henderson real estate",

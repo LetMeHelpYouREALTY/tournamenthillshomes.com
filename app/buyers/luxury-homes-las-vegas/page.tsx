@@ -402,26 +402,6 @@ export default function LuxuryHomesPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-900 text-white rounded-xl p-8">
-              <blockquote className="text-lg italic mb-4">
-                "Luxury buyers expect discretion, market expertise, and flawless
-                execution. In this price range, one wrong move can cost hundreds
-                of thousands of dollars. My clients trust me because I've closed
-                $127M+ in transactions and understand that their time and
-                privacy are worth more than any commission.{" "}
-                <strong>Berkshire Hathaway HomeServices</strong>
-                provides the global resources and credibility that luxury
-                transactions demand."
-              </blockquote>
-              <cite className="text-slate-300 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada
-                Properties
-              </cite>
-            </div>
-          </section>
-
           {/* CTA */}
           <section className="text-center bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
