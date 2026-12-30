@@ -78,6 +78,10 @@ export default async function Home() {
                 <span className="font-semibold text-white">Since 2008</span>
                 <span>Las Vegas Experience</span>
               </div>
+              <div className="flex items-center gap-2">
+                <span className="font-semibold text-white">4.9★</span>
+                <span>Realtor.com (51 reviews, December 2026)</span>
+              </div>
             </div>
           </div>
         </section>

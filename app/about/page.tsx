@@ -446,7 +446,7 @@ export default function AboutPage() {
               What Clients Say About Dr. Jan Duffy
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              With hundreds of satisfied clients, Dr. Jan
+              With a 4.9★ rating from 51 Realtor.com reviews (December 2026) and hundreds of satisfied clients, Dr. Jan
               has built a reputation for excellence, integrity, and personalized
               service.
             </p>
